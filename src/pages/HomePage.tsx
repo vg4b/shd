@@ -103,6 +103,11 @@ const HomePage: React.FC = () => {
 
   const coupons: DiscountCoupon[] = [
     {
+      description: t("coupons.blackFriday") + ":",
+      code: validCoupons.blackFriday.code,
+      validUntil: validCoupons.blackFriday.validUntil,
+    },
+    {
       description: t("coupons.wordpressHosting") + ":",
       code: validCoupons.wordpressHosting.code,
     },
@@ -259,6 +264,10 @@ const HomePage: React.FC = () => {
             <div className="hero-coupons">
               <h3 className="h5 mb-3 text-white-50">{t("topCoupons")}</h3>
               <div className="hero-coupon-item">
+                <span>{t("services.blackFriday.title")}</span>
+                <span className="hero-coupon-code">{validCoupons.blackFriday.code}</span>
+              </div>
+              <div className="hero-coupon-item">
                 <span>{t("services.wordpressHosting.title")}</span>
                 <span className="hero-coupon-code">{validCoupons.wordpressHosting.code}</span>
               </div>
@@ -280,6 +289,18 @@ const HomePage: React.FC = () => {
       </div>
 
       <div className="row">
+        <InfoTile
+          title={t("services.blackFriday.title")}
+          content={t("services.blackFriday.content")}
+          icon="hosting"
+          recommended
+          recommendedLabel={t("recommended")}
+          discountCode={{
+            code: validCoupons.blackFriday.code,
+            validUntil: validCoupons.blackFriday.validUntil,
+          }}
+          internalLink="/black-friday"
+        />
         <InfoTile
           title={t("services.wordpressHosting.title")}
           content={t("services.wordpressHosting.content")}

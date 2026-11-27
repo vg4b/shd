@@ -14,6 +14,7 @@ const routes = [
   "disk",
   "mailhosting",
   "renewal",
+  "black-friday",
   "blog",
   "blog/wordpress-hosting-lowcost-vs-nolimit",
   "blog/vps-on-vs-vps-ssd",

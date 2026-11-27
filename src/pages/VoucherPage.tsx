@@ -25,6 +25,8 @@ const getLocalizedUrl = (baseUrl: string, language: string): string => {
 
 const getServiceUrl = (category: keyof typeof validCoupons, language: string): string => {
   const urls = {
+    // Black Friday landing page inserts the BF26 coupon automatically on order
+    blackFriday: "https://vedos.cz/black-friday/?ap=80721",
     webhostingNoLimit: `https://order.wedos.com/cs/webhosting/order.html?step=1&coupon_code=${validCoupons.webhostingNoLimit.code}&variant=nolimit&ap=Lf2pCY`,
     webhostingLowCost: `https://order.wedos.com/cs/webhosting/order.html?step=1&coupon_code=${validCoupons.webhostingLowCost.code}&variant=lowcost&ap=Lf2pCY`,
     domains: "https://www.vedos.cz/domeny/?ap=Lf2pCY",
@@ -156,6 +158,7 @@ const VoucherPage: React.FC<VoucherPageProps> = ({ category }) => {
     if (cat === 'website') return 'website';
     if (cat === 'disk') return 'disk';
     if (cat === 'mailhosting') return 'mail';
+    if (cat === 'blackFriday') return 'hosting';
     return 'renewal';
   };
 

@@ -15,6 +15,7 @@ import WebsitePage from './pages/WebsitePage';
 import DiskPage from './pages/DiskPage';
 import MailhostingPage from './pages/MailhostingPage';
 import RenewalPage from './pages/RenewalPage';
+import BlackFridayPage from './pages/BlackFridayPage';
 import PrivacyPolicyPage from './pages/PrivacyPolicyPage';
 import BlogPage from './pages/BlogPage';
 import BlogPostPage from './pages/BlogPostPage';
@@ -32,6 +33,7 @@ const AppContent: React.FC = () => {
     { path: "disk", element: <DiskPage /> },
     { path: "mailhosting", element: <MailhostingPage /> },
     { path: "renewal", element: <RenewalPage /> },
+    { path: "black-friday", element: <BlackFridayPage /> },
     { path: "privacy", element: <PrivacyPolicyPage /> },
     { path: "blog", element: <BlogPage /> },
     { path: "blog/:slug", element: <BlogPostPage /> }

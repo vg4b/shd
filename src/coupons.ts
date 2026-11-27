@@ -1,4 +1,8 @@
 export const validCoupons = {
+  blackFriday: {
+    code: "BF26",
+    validUntil: "6.12.2026",
+  },
   webhostingNoLimit: {
     code: "WN2616TWAJ",
     validUntil: "31.12.2026",

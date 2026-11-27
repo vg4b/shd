@@ -65,6 +65,7 @@ export const translations = {
       // cd: 'VEDOS CD sleva 25 %',
       disk: 'VEDOS Disk sleva 25 %',
       mailhosting: 'Mailhosting sleva 50 %',
+      blackFriday: 'Black Friday: Webhosting NoLimit sleva 80 % (kupón BF26)',
       renewal: 'Sleva na PRODLOUŽENÍ',
       renewalInfo: {
         text: '(max. 300x). Případně zkuste najít v',
@@ -124,6 +125,11 @@ export const translations = {
         content: 'Moderní e-mail na vlastní doméně s českou podporou. Stabilní a bezpečná služba s daty uloženými výhradně v datacentru v ČR.',
         cta: 'Získat mailhosting se slevou 50%'
       },
+      blackFriday: {
+        title: 'Black Friday 2026',
+        content: 'Black Friday na Vedos.cz: webhosting NoLimit se slevou 80 % na první rok, NoLimit WP −60 % a další hosting až −60 %. Jeden kupón BF26 platí na webhosting, WordPress hosting, mailhosting, VPS, disky i dedikované servery. Akce platí do 6. 12. 2026.',
+        cta: 'Získat Black Friday slevu 80 %'
+      },
       renewal: {
         title: 'Prodloužení služeb',
         content: 'Speciální sleva na prodloužení stávajících služeb (max. 300x).',
@@ -161,6 +167,7 @@ export const translations = {
         website: 'VEDOS WebSite umožňuje rychlé sestavení webu bez programování. Vyberete si šablonu, upravíte obsah a publikujete. Řešení je ideální pro živnostníky a malé firmy, které chtějí být online bez zbytečné složitosti.\n\nDíky akční slevě získáte profesionálně vypadající web za zlomek ceny oproti zakázkovému vývoji.',
         disk: 'VEDOS Disk je bezpečné vzdálené úložiště pro zálohy a archivaci. Přístup přes FTP, rsync, SMB, SVN či Git umožňuje snadnou integraci do Vašich procesů. Vhodné pro firmy i jednotlivce, kteří potřebují spolehlivý prostor mimo vlastní infrastrukturu.\n\nSlevový kód sníží náklady na dlouhodobé uchovávání dat.',
         mailhosting: 'Mailhosting na vlastní doméně posílí profesionální prezentaci firmy. Služba nabízí moderní webmail, antivirovou a antispamovou ochranu a data uložená v ČR. Snadno přidáte další schránky a nastavíte přesměrování či aliasy.\n\nSe slevou vyřešíte firemní e-mail rychle a levně.',
+        blackFriday: 'Black Friday je nejvýhodnější chvíle v roce, kdy spustit nový web nebo přesunout ten stávající. Webhosting NoLimit – nejprodávanější hosting v Česku s neomezeným prostorem a podporou 24/7 – získáte se slevou 80 % na první rok. NoLimit WP pro WordPress je zlevněný o 60 %, Webhosting Extra o 60 %, Extra WP o 40 %, mailhosting, VPS ON, VPS SSD a Disk o 30 % a dedikované servery o 10 %.\n\nNa stránce Black Friday se kupón BF26 při objednávce vloží automaticky. Zlevněné jsou i domény: .online, .store a .tech za 10 Kč na první rok (kupóny BF26NLN, BF26STR, BF26TCH) a .eu se slevou 40 % (kupón BF26EU). Slevy platí na nové služby a pouze na první fakturační období.',
         renewal: 'Se slevou na prodloužení ušetříte při zachování stávajících parametrů služeb. Vhodné pro dlouhodobé projekty, kde se vyplatí stabilita a kontinuální provoz bez výpadků. Sledujte newsletter – často obsahuje výhodné kódy na více prodloužení.'
       },
       faqs: {
@@ -198,6 +205,11 @@ export const translations = {
           { q: 'Podporujete vlastní doménu?', a: 'Ano, e‑maily běží na Vaší doméně, což působí profesionálně a důvěryhodně.' },
           { q: 'Je k dispozici antispam?', a: 'Ano, součástí je antispamová a antivirová ochrana a moderní webmail.' },
           { q: 'Kolik schránek mohu mít?', a: 'Počet schránek lze snadno rozšiřovat podle potřeb týmu nebo firmy.' }
+        ],
+        blackFriday: [
+          { q: 'Do kdy Black Friday akce platí?', a: 'Akce platí od 23. 11. do 6. 12. 2026 včetně. Některé kupóny mají omezený počet použití, proto doporučujeme objednat včas.' },
+          { q: 'Musím kupón BF26 zadávat ručně?', a: 'Ne. Když objednáte přes odkaz na stránku Black Friday, kupón BF26 se vloží automaticky. Případně jej můžete zadat v košíku ručně.' },
+          { q: 'Platí sleva i na prodloužení?', a: 'Ne, slevy platí jen na nové služby a na první fakturační období. Prodloužení se účtuje za běžnou cenu.' }
         ],
         renewal: [
           { q: 'Na jaké služby sleva platí?', a: 'Na prodloužení stávajících služeb dle aktuálních podmínek akce.' },
@@ -271,6 +283,7 @@ export const translations = {
       // cd: 'VEDOS CD 25% discount',
       disk: 'VEDOS Disk 25% discount',
       mailhosting: 'Mailhosting 50% discount',
+      blackFriday: 'Black Friday: Webhosting NoLimit 80% discount (coupon BF26)',
       renewal: 'RENEWAL Discount',
       renewalInfo: {
         text: '(max. 300x). Alternatively, check the',
@@ -330,6 +343,11 @@ export const translations = {
         content: 'Modern email on your own domain with Czech support. Stable and secure service with data stored exclusively in Czech Republic datacenter.',
         cta: 'Get mailhosting with 50% discount'
       },
+      blackFriday: {
+        title: 'Black Friday 2026',
+        content: 'Black Friday at Vedos.cz: NoLimit web hosting 80% off the first year, NoLimit WP −60% and other hosting up to −60%. One coupon, BF26, works for web hosting, WordPress hosting, mail hosting, VPS, disks and dedicated servers. Valid until 6 December 2026.',
+        cta: 'Get the 80% Black Friday discount'
+      },
       renewal: {
         title: 'Service Renewal',
         content: 'Special discount on existing service renewals (max. 300x).',
@@ -367,6 +385,7 @@ export const translations = {
         website: 'VEDOS WebSite lets you build a website without coding. Pick a template, edit content and publish. It is ideal for freelancers and small businesses who want to get online quickly.\n\nThe promo makes professional‑looking websites very affordable compared to custom development.',
         disk: 'VEDOS Disk is secure remote storage for backups and archives. Access via FTP, rsync, SMB, SVN or Git integrates easily with your workflows. Suitable for companies and individuals who need reliable space outside their own infrastructure.\n\nThe coupon reduces the total cost of long‑term data retention.',
         mailhosting: 'Mailhosting on your own domain improves your professional image. You get modern webmail, anti‑virus and anti‑spam protection, with data stored in the Czech Republic. It is easy to add mailboxes and configure aliases.\n\nWith the discount, you can set up company email quickly and affordably.',
+        blackFriday: 'Black Friday is the best time of the year to launch a new website or move an existing one. NoLimit web hosting – the best-selling hosting in the Czech Republic with unlimited space and 24/7 support – is 80% off for the first year. NoLimit WP for WordPress is 60% off, Webhosting Extra 60%, Extra WP 40%, mail hosting, VPS ON, VPS SSD and Disk 30%, and dedicated servers 10%.\n\nOn the Black Friday page the BF26 coupon is applied to your order automatically. Domains are discounted too: .online, .store and .tech for CZK 10 for the first year (coupons BF26NLN, BF26STR, BF26TCH) and .eu 40% off (coupon BF26EU). Discounts apply to new services and only to the first billing period.',
         renewal: 'Renewal discounts reduce costs while keeping your current service parameters. Great for long‑running projects that benefit from stability and uninterrupted operation. Watch the newsletter – it often includes generous renewal codes.'
       },
       faqs: {
@@ -404,6 +423,11 @@ export const translations = {
           { q: 'Do you support my own domain?', a: 'Yes, email runs on your domain for a professional, trustworthy presence.' },
           { q: 'Is anti‑spam included?', a: 'Yes, anti‑spam and anti‑virus protection with modern webmail are included.' },
           { q: 'How many mailboxes can I have?', a: 'You can easily add more mailboxes as your team grows.' }
+        ],
+        blackFriday: [
+          { q: 'How long does the Black Friday sale last?', a: 'The sale runs from 23 November to 6 December 2026. Some coupons have a limited number of uses, so order early.' },
+          { q: 'Do I have to enter the BF26 coupon manually?', a: 'No. If you order through the Black Friday page link, the BF26 coupon is applied automatically. You can also enter it in the cart yourself.' },
+          { q: 'Does the discount apply to renewals?', a: 'No, the discounts apply only to new services and the first billing period. Renewals are charged at the regular price.' }
         ],
         renewal: [
           { q: 'Which services does it apply to?', a: 'Renewals of existing services according to current promo rules.' },
@@ -477,6 +501,7 @@ export const translations = {
       // cd: 'VEDOS CD rabat 25%',
       disk: 'VEDOS Disk rabat 25%',
       mailhosting: 'Mailhosting rabat 50%',
+      blackFriday: 'Black Friday: Webhosting NoLimit rabat 80% (kupon BF26)',
       renewal: 'Rabat na PRZEDŁUŻENIE',
       renewalInfo: {
         text: '(maks. 300x). Ewentualnie sprawdź w',
@@ -536,6 +561,11 @@ export const translations = {
         content: 'Nowoczesny e-mail na własnej domenie z czeskim wsparciem. Stabilna i bezpieczna usługa z danymi przechowywanymi wyłącznie w centrum danych w Czechach.',
         cta: 'Uzyskaj mailhosting z 50% rabatem'
       },
+      blackFriday: {
+        title: 'Black Friday 2026',
+        content: 'Black Friday w Vedos.cz: webhosting NoLimit 80% taniej na pierwszy rok, NoLimit WP −60% i inny hosting do −60%. Jeden kupon BF26 działa na webhosting, hosting WordPress, mailhosting, VPS, dyski i serwery dedykowane. Ważny do 6.12.2026.',
+        cta: 'Odbierz rabat Black Friday 80%'
+      },
       renewal: {
         title: 'Przedłużenie usług',
         content: 'Specjalna zniżka na przedłużenie istniejących usług (maks. 300x).',
@@ -572,6 +602,7 @@ export const translations = {
         website: 'VEDOS WebSite umożliwia stworzenie strony bez programowania. Wybierz szablon, edytuj treść i opublikuj. Rozwiązanie idealne dla jednoosobowych firm i małych biznesów.\n\nPromocja znacząco obniża koszt profesjonalnie wyglądającej witryny.',
         disk: 'VEDOS Disk to bezpieczna pamięć masowa na kopie zapasowe i archiwum. Dostęp przez FTP, rsync, SMB, SVN, Git ułatwia integrację z procesami.\n\nKupon obniża koszt długoterminowej retencji danych.',
         mailhosting: 'Mailhosting na własnej domenie wzmacnia wizerunek firmy. Nowoczesny webmail i ochrona antyspamowa/antywirusowa, dane w centrum danych w Czechach.\n\nDzięki zniżce szybko i tanio uruchomisz pocztę firmową.',
+        blackFriday: 'Black Friday to najlepszy moment w roku, aby uruchomić nową stronę lub przenieść obecną. Webhosting NoLimit – najlepiej sprzedający się hosting w Czechach z nielimitowaną przestrzenią i wsparciem 24/7 – kupisz 80% taniej na pierwszy rok. NoLimit WP dla WordPressa jest tańszy o 60%, Webhosting Extra o 60%, Extra WP o 40%, mailhosting, VPS ON, VPS SSD i Disk o 30%, a serwery dedykowane o 10%.\n\nNa stronie Black Friday kupon BF26 zostanie dodany do zamówienia automatycznie. Taniej są też domeny: .online, .store i .tech za 10 CZK na pierwszy rok (kupony BF26NLN, BF26STR, BF26TCH) oraz .eu z rabatem 40% (kupon BF26EU). Rabaty dotyczą nowych usług i tylko pierwszego okresu rozliczeniowego.',
         renewal: 'Zniżka na przedłużenie obniża koszty przy zachowaniu bieżących parametrów usług. Dobre dla projektów długoterminowych. Warto śledzić newsletter z kodami.'
       },
       faqs: {
@@ -609,6 +640,11 @@ export const translations = {
           { q: 'Czy obsługujecie własną domenę?', a: 'Tak, poczta działa na Twojej domenie – profesjonalnie i wiarygodnie.' },
           { q: 'Czy jest antyspam?', a: 'Tak, dostępna jest ochrona antyspamowa i antywirusowa oraz nowoczesny webmail.' },
           { q: 'Ile skrzynek mogę mieć?', a: 'Liczbę skrzynek można łatwo zwiększać wraz z rozwojem zespołu.' }
+        ],
+        blackFriday: [
+          { q: 'Do kiedy trwa promocja Black Friday?', a: 'Promocja trwa od 23.11 do 6.12.2026. Niektóre kupony mają ograniczoną liczbę użyć, dlatego warto zamówić wcześniej.' },
+          { q: 'Czy muszę wpisać kupon BF26 ręcznie?', a: 'Nie. Przy zamówieniu przez link do strony Black Friday kupon BF26 zostanie dodany automatycznie. Możesz go też wpisać w koszyku.' },
+          { q: 'Czy rabat obejmuje przedłużenie?', a: 'Nie, rabaty dotyczą tylko nowych usług i pierwszego okresu rozliczeniowego. Przedłużenie jest w normalnej cenie.' }
         ],
         renewal: [
           { q: 'Jakie usługi obejmuje zniżka?', a: 'Przedłużenia istniejących usług zgodnie z zasadami promocji.' },
@@ -682,6 +718,7 @@ export const translations = {
       // cd: 'VEDOS CD zľava 25 %',
       disk: 'VEDOS Disk zľava 25 %',
       mailhosting: 'Mailhosting zľava 50 %',
+      blackFriday: 'Black Friday: Webhosting NoLimit zľava 80 % (kupón BF26)',
       renewal: 'Zľava na PREDĹŽENIE',
       renewalInfo: {
         text: '(max. 300x). Prípadne skúste nájsť v',
@@ -741,6 +778,11 @@ export const translations = {
         content: 'Moderný e-mail na vlastnej doméne s českou podporou. Stabilná a bezpečná služba s dátami uloženými výhradne v datacentre v ČR.',
         cta: 'Získať mailhosting so zľavou 50%'
       },
+      blackFriday: {
+        title: 'Black Friday 2026',
+        content: 'Black Friday na Vedos.cz: webhosting NoLimit so zľavou 80 % na prvý rok, NoLimit WP −60 % a ďalší hosting až −60 %. Jeden kupón BF26 platí na webhosting, WordPress hosting, mailhosting, VPS, disky aj dedikované servery. Akcia platí do 6. 12. 2026.',
+        cta: 'Získať Black Friday zľavu 80 %'
+      },
       renewal: {
         title: 'Predĺženie služieb',
         content: 'Špeciálna zľava na predĺženie existujúcich služieb (max. 300x).',
@@ -777,6 +819,7 @@ export const translations = {
         website: 'VEDOS WebSite umožní zostaviť web bez programovania. Vyberiete šablónu, upravíte obsah a publikujete. Ideálne pre živnostníkov a malé firmy.\n\nVďaka zľave získate profesionálny web za nízku cenu.',
         disk: 'VEDOS Disk je bezpečné vzdialené úložisko pre zálohy a archív. Prístup cez FTP, rsync, SMB, SVN či Git uľahčuje integráciu do procesov.\n\nKupón znižuje náklady na dlhodobé uloženie dát.',
         mailhosting: 'Mailhosting na vlastnej doméne podporí profesionálny imidž. Moderný webmail, antispam/antivírus a dáta uložené v ČR. Jednoduché rozširovanie počtu schránok.\n\nSo zľavou vybavíte firemný e‑mail rýchlo a výhodne.',
+        blackFriday: 'Black Friday je najvýhodnejšia chvíľa v roku na spustenie nového webu alebo presun toho existujúceho. Webhosting NoLimit – najpredávanejší hosting v Česku s neobmedzeným priestorom a podporou 24/7 – získate so zľavou 80 % na prvý rok. NoLimit WP pre WordPress je zlacnený o 60 %, Webhosting Extra o 60 %, Extra WP o 40 %, mailhosting, VPS ON, VPS SSD a Disk o 30 % a dedikované servery o 10 %.\n\nNa stránke Black Friday sa kupón BF26 pri objednávke vloží automaticky. Zlacnené sú aj domény: .online, .store a .tech za 10 Kč na prvý rok (kupóny BF26NLN, BF26STR, BF26TCH) a .eu so zľavou 40 % (kupón BF26EU). Zľavy platia na nové služby a iba na prvé fakturačné obdobie.',
         renewal: 'Zľava na predĺženie znižuje náklady pri zachovaní parametrov. Vhodné pre dlhodobé projekty so zameraním na stabilitu. Sledujte newsletter pre výhodné kódy.'
       },
       faqs: {
@@ -814,6 +857,11 @@ export const translations = {
           { q: 'Podporujete vlastnú doménu?', a: 'Áno, e‑mail beží na Vašej doméne – profesionálne a dôveryhodne.' },
           { q: 'Je zahrnutý antispam?', a: 'Áno, antispam a antivírus s moderným webmailom.' },
           { q: 'Koľko schránok môžem mať?', a: 'Počet schránok možno jednoducho rozširovať.' }
+        ],
+        blackFriday: [
+          { q: 'Dokedy platí Black Friday akcia?', a: 'Akcia platí od 23. 11. do 6. 12. 2026. Niektoré kupóny majú obmedzený počet použití, preto odporúčame objednať včas.' },
+          { q: 'Musím kupón BF26 zadávať ručne?', a: 'Nie. Keď objednáte cez odkaz na stránku Black Friday, kupón BF26 sa vloží automaticky. Prípadne ho môžete zadať v košíku.' },
+          { q: 'Platí zľava aj na predĺženie?', a: 'Nie, zľavy platia iba na nové služby a na prvé fakturačné obdobie. Predĺženie sa účtuje za bežnú cenu.' }
         ],
         renewal: [
           { q: 'Na ktoré služby platí zľava?', a: 'Na predĺženie existujúcich služieb podľa pravidiel akcie.' },
@@ -887,6 +935,7 @@ export const translations = {
       // cd: 'VEDOS CD 25% Rabatt',
       disk: 'VEDOS Disk 25% Rabatt',
       mailhosting: 'Mailhosting 50% Rabatt',
+      blackFriday: 'Black Friday: Webhosting NoLimit 80% Rabatt (Gutschein BF26)',
       renewal: 'VERLÄNGERUNGS-Rabatt',
       renewalInfo: {
         text: '(max. 300x). Alternativ im',
@@ -946,6 +995,11 @@ export const translations = {
         content: 'Moderne E-Mail auf eigener Domain mit tschechischem Support. Stabile und sichere Dienstleistung mit Daten, die ausschließlich im Rechenzentrum in Tschechien gespeichert werden.',
         cta: 'Mailhosting mit 50% Rabatt erhalten'
       },
+      blackFriday: {
+        title: 'Black Friday 2026',
+        content: 'Black Friday bei Vedos.cz: Webhosting NoLimit 80% günstiger im ersten Jahr, NoLimit WP −60% und weiteres Hosting bis −60%. Ein Gutschein, BF26, gilt für Webhosting, WordPress Hosting, Mailhosting, VPS, Disks und dedizierte Server. Gültig bis 6.12.2026.',
+        cta: '80% Black-Friday-Rabatt sichern'
+      },
       renewal: {
         title: 'Dienstverlängerung',
         content: 'Spezieller Rabatt auf die Verlängerung bestehender Dienste (max. 300x).',
@@ -983,6 +1037,7 @@ export const translations = {
         website: 'VEDOS WebSite ermöglicht den schnellen Aufbau einer Website ohne Programmierung. Vorlage wählen, Inhalte anpassen und veröffentlichen – ideal für kleine Unternehmen.\n\nDie Aktion macht professionelle Websites deutlich günstiger als Individualentwicklung.',
         disk: 'VEDOS Disk ist sicherer externer Speicher für Backups und Archivierung. Zugriff über FTP, rsync, SMB, SVN oder Git – einfach in Workflows integrierbar.\n\nDer Gutschein senkt die Kosten der Langzeitaufbewahrung.',
         mailhosting: 'Mailhosting auf eigener Domain stärkt das professionelle Auftreten. Moderner Webmail, Anti‑Spam/Anti‑Virus, Daten in Rechenzentren in Tschechien.\n\nMit dem Rabatt richten Sie Firmen‑E‑Mail schnell und günstig ein.',
+        blackFriday: 'Black Friday ist der günstigste Zeitpunkt im Jahr, um eine neue Website zu starten oder eine bestehende umzuziehen. Webhosting NoLimit – das meistverkaufte Hosting in Tschechien mit unbegrenztem Speicher und 24/7-Support – gibt es im ersten Jahr 80% günstiger. NoLimit WP für WordPress ist 60% günstiger, Webhosting Extra 60%, Extra WP 40%, Mailhosting, VPS ON, VPS SSD und Disk 30% und dedizierte Server 10%.\n\nAuf der Black-Friday-Seite wird der Gutschein BF26 bei der Bestellung automatisch eingefügt. Auch Domains sind reduziert: .online, .store und .tech für 10 CZK im ersten Jahr (Gutscheine BF26NLN, BF26STR, BF26TCH) und .eu mit 40% Rabatt (Gutschein BF26EU). Die Rabatte gelten für neue Dienste und nur für den ersten Abrechnungszeitraum.',
         renewal: 'Mit dem Verlängerungsrabatt sparen Sie bei gleichbleibenden Parametern. Ideal für langfristige Projekte mit Fokus auf Stabilität. Newsletter beachten – oft mit attraktiven Codes.'
       },
       faqs: {
@@ -1020,6 +1075,11 @@ export const translations = {
           { q: 'Unterstützen Sie eigene Domains?', a: 'Ja, E‑Mails laufen auf Ihrer Domain – professionell und vertrauenswürdig.' },
           { q: 'Gibt es Anti‑Spam?', a: 'Ja, Anti‑Spam und Anti‑Virus sowie moderner Webmail sind enthalten.' },
           { q: 'Wie viele Postfächer sind möglich?', a: 'Die Anzahl lässt sich flexibel erweitern.' }
+        ],
+        blackFriday: [
+          { q: 'Wie lange läuft die Black-Friday-Aktion?', a: 'Die Aktion läuft vom 23.11. bis 6.12.2026. Einige Gutscheine sind in der Anzahl begrenzt, daher lohnt sich eine frühe Bestellung.' },
+          { q: 'Muss ich den Gutschein BF26 manuell eingeben?', a: 'Nein. Bei einer Bestellung über den Link zur Black-Friday-Seite wird BF26 automatisch eingefügt. Sie können ihn auch selbst im Warenkorb eingeben.' },
+          { q: 'Gilt der Rabatt auch für Verlängerungen?', a: 'Nein, die Rabatte gelten nur für neue Dienste und den ersten Abrechnungszeitraum. Verlängerungen werden zum regulären Preis berechnet.' }
         ],
         renewal: [
           { q: 'Für welche Dienste gilt der Rabatt?', a: 'Für Verlängerungen bestehender Dienste gemäß Aktionsregeln.' },
@@ -1092,6 +1152,7 @@ export const translations = {
       website: 'VEDOS WebSite sconto del 50%',
       disk: 'VEDOS Disk sconto del 25%',
       mailhosting: 'Mailhosting sconto del 50%',
+      blackFriday: 'Black Friday: Webhosting NoLimit sconto del 80% (coupon BF26)',
       renewal: 'Sconto RINNOVO',
       renewalInfo: {
         text: '(max. 300x). In alternativa, controlla la',
@@ -1146,6 +1207,11 @@ export const translations = {
         content: 'Email moderna sul tuo dominio con supporto ceco. Servizio stabile e sicuro con dati archiviati esclusivamente nel datacenter nella Repubblica Ceca.',
         cta: 'Ottieni mailhosting con il 50% di sconto'
       },
+      blackFriday: {
+        title: 'Black Friday 2026',
+        content: 'Black Friday su Vedos.cz: webhosting NoLimit scontato del 80% per il primo anno, NoLimit WP −60% e altri hosting fino al −60%. Un solo coupon, BF26, vale per webhosting, hosting WordPress, mailhosting, VPS, dischi e server dedicati. Valido fino al 6.12.2026.',
+        cta: 'Ottieni lo sconto Black Friday del 80%'
+      },
       renewal: {
         title: 'Rinnovo Servizi',
         content: 'Sconto speciale sul rinnovo dei servizi esistenti (max. 300x).',
@@ -1183,6 +1249,7 @@ export const translations = {
         website: 'VEDOS WebSite ti permette di costruire un sito web senza codificare. Scegli un template, modifica i contenuti e pubblica. È ideale per liberi professionisti e piccole imprese che vogliono andare online rapidamente.\n\nLa promozione rende i siti web dall\'aspetto professionale molto convenienti rispetto allo sviluppo personalizzato.',
         disk: 'VEDOS Disk è uno storage remoto sicuro per backup e archivi. L\'accesso tramite FTP, rsync, SMB, SVN o Git si integra facilmente con i tuoi flussi di lavoro. Adatto per aziende e privati che necessitano di spazio affidabile al di fuori della propria infrastruttura.\n\nIl coupon riduce il costo totale della conservazione dei dati a lungo termine.',
         mailhosting: 'Il Mailhosting sul tuo dominio migliora la tua immagine professionale. Ottieni webmail moderna, protezione antivirus e antispam, con dati archiviati nella Repubblica Ceca. È facile aggiungere caselle di posta e configurare alias.\n\nCon lo sconto, puoi configurare la posta aziendale rapidamente e a prezzi accessibili.',
+        blackFriday: 'Il Black Friday è il momento più conveniente dell’anno per lanciare un nuovo sito o trasferire quello esistente. Il webhosting NoLimit – l’hosting più venduto in Repubblica Ceca, con spazio illimitato e supporto 24/7 – è scontato del 80% per il primo anno. NoLimit WP per WordPress è scontato del 60%, Webhosting Extra del 60%, Extra WP del 40%, mailhosting, VPS ON, VPS SSD e Disk del 30% e i server dedicati del 10%.\n\nSulla pagina Black Friday il coupon BF26 viene applicato automaticamente all’ordine. Anche i domini sono scontati: .online, .store e .tech a 10 CZK per il primo anno (coupon BF26NLN, BF26STR, BF26TCH) e .eu con il 40% di sconto (coupon BF26EU). Gli sconti valgono per i nuovi servizi e solo per il primo periodo di fatturazione.',
         renewal: 'Gli sconti sul rinnovo riducono i costi mantenendo i parametri del servizio correnti. Ottimo per progetti a lungo termine che beneficiano di stabilità e funzionamento ininterrotto. Segui la newsletter – spesso include generosi codici di rinnovo.'
       },
       faqs: {
@@ -1220,6 +1287,11 @@ export const translations = {
           { q: 'Supportate il mio dominio?', a: 'Sì, l\'email funziona sul tuo dominio per una presenza professionale e affidabile.' },
           { q: 'È incluso l\'antispam?', a: 'Sì, protezione antispam e antivirus con webmail moderna sono inclusi.' },
           { q: 'Quante caselle di posta posso avere?', a: 'Puoi facilmente aggiungere più caselle di posta man mano che il tuo team cresce.' }
+        ],
+        blackFriday: [
+          { q: 'Fino a quando è valida la promozione Black Friday?', a: 'La promozione è valida dal 23.11 al 6.12.2026. Alcuni coupon hanno un numero limitato di utilizzi, quindi conviene ordinare presto.' },
+          { q: 'Devo inserire il coupon BF26 manualmente?', a: 'No. Ordinando tramite il link alla pagina Black Friday, il coupon BF26 viene applicato automaticamente. Puoi anche inserirlo nel carrello.' },
+          { q: 'Lo sconto vale anche per i rinnovi?', a: 'No, gli sconti valgono solo per i nuovi servizi e per il primo periodo di fatturazione. I rinnovi sono al prezzo normale.' }
         ],
         renewal: [
           { q: 'A quali servizi si applica?', a: 'Ai rinnovi dei servizi esistenti secondo le regole promozionali correnti.' },
