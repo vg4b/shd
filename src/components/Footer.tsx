@@ -48,7 +48,6 @@ const Footer: React.FC = () => {
               <li><a href="https://www.vininfo.cz/" target="_blank" rel="noopener noreferrer">{t('footer.services.vinInfo')}</a></li>
               <li><a href="https://fixweb.cz" target="_blank" rel="noopener noreferrer">{t('footer.services.fixweb')}</a></li>
               <li><a href="https://www.dealora.cz/" target="_blank" rel="noopener noreferrer">{t('footer.services.dealora')}</a></li>
-              <li><a href="https://jsouobchodyotevrene.cz/" target="_blank" rel="noopener noreferrer">{t('footer.services.openShops')}</a></li>
               <li><a href="https://www.kurzykaret.cz/" target="_blank" rel="noopener noreferrer">{t('footer.services.kurzyKaret')}</a></li>
             </ul>
           </section>

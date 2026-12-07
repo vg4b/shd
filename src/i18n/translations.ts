@@ -31,7 +31,6 @@ export const translations = {
         vinInfo: 'VIN Info.cz — kontrola vozidla',
         fixweb: 'FixWeb.cz — opravy webů',
         dealora: 'Dealora.cz — slevové kódy',
-        openShops: 'Jsou obchody otevřené?',
         kurzyKaret: 'KurzyKaret.cz — kurzy při platbě kartou'
       }
     },
@@ -249,7 +248,6 @@ export const translations = {
         vinInfo: 'VIN Info.cz — vehicle check',
         fixweb: 'FixWeb.cz — website fixes',
         dealora: 'Dealora.cz — discount codes',
-        openShops: 'Are shops open?',
         kurzyKaret: 'KurzyKaret.cz — card payment exchange rates'
       }
     },
@@ -467,7 +465,6 @@ export const translations = {
         vinInfo: 'VIN Info.cz — sprawdzenie pojazdu',
         fixweb: 'FixWeb.cz — naprawy stron',
         dealora: 'Dealora.cz — kody rabatowe',
-        openShops: 'Czy sklepy są otwarte?',
         kurzyKaret: 'KurzyKaret.cz — kursy przy płatności kartą'
       }
     },
@@ -684,7 +681,6 @@ export const translations = {
         vinInfo: 'VIN Info.cz — kontrola vozidla',
         fixweb: 'FixWeb.cz — opravy webov',
         dealora: 'Dealora.cz — zľavové kódy',
-        openShops: 'Sú obchody otvorené?',
         kurzyKaret: 'KurzyKaret.cz — kurzy pri platbe kartou'
       }
     },
@@ -901,7 +897,6 @@ export const translations = {
         vinInfo: 'VIN Info.cz — Fahrzeugprüfung',
         fixweb: 'FixWeb.cz — Webseiten-Reparaturen',
         dealora: 'Dealora.cz — Rabattcodes',
-        openShops: 'Sind die Geschäfte geöffnet?',
         kurzyKaret: 'KurzyKaret.cz — Kurse bei Kartenzahlung'
       }
     },
@@ -1119,7 +1114,6 @@ export const translations = {
         vinInfo: 'VIN Info.cz — controllo veicolo',
         fixweb: 'FixWeb.cz — riparazioni siti web',
         dealora: 'Dealora.cz — codici sconto',
-        openShops: 'I negozi sono aperti?',
         kurzyKaret: 'KurzyKaret.cz — tassi al pagamento con carta'
       }
     },
