@@ -109,7 +109,7 @@
   <!-- Domains Pages -->
   <url>
     <loc>https://slevy-hosting-domeny.cz/domains/</loc>
-    <lastmod>2025-12-18</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://slevy-hosting-domeny.cz/domains/"/>
@@ -124,7 +124,7 @@
   <!-- VPS ON Pages -->
   <url>
     <loc>https://slevy-hosting-domeny.cz/vps-on/</loc>
-    <lastmod>2025-12-18</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://slevy-hosting-domeny.cz/vps-on/"/>
@@ -139,7 +139,7 @@
   <!-- VPS SSD Pages -->
   <url>
     <loc>https://slevy-hosting-domeny.cz/vps-ssd/</loc>
-    <lastmod>2025-12-18</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://slevy-hosting-domeny.cz/vps-ssd/"/>
@@ -154,7 +154,7 @@
   <!-- Disk Pages -->
   <url>
     <loc>https://slevy-hosting-domeny.cz/disk/</loc>
-    <lastmod>2025-12-18</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://slevy-hosting-domeny.cz/disk/"/>
@@ -184,7 +184,7 @@
   <!-- Renewal Pages -->
   <url>
     <loc>https://slevy-hosting-domeny.cz/renewal/</loc>
-    <lastmod>2025-12-18</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://slevy-hosting-domeny.cz/renewal/"/>
@@ -199,7 +199,7 @@
   <!-- Blog -->
   <url>
     <loc>https://slevy-hosting-domeny.cz/blog/</loc>
-    <lastmod>2026-02-17</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="cs" href="https://slevy-hosting-domeny.cz/blog/"/>
@@ -214,16 +214,9 @@
   <!-- Blog Post: WP LowCost vs WP NoLimit -->
   <url>
     <loc>https://slevy-hosting-domeny.cz/blog/wordpress-hosting-lowcost-vs-nolimit/</loc>
-    <lastmod>2026-02-17</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://slevy-hosting-domeny.cz/blog/wordpress-hosting-lowcost-vs-nolimit/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://slevy-hosting-domeny.cz/en/blog/wordpress-hosting-lowcost-vs-nolimit/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://slevy-hosting-domeny.cz/pl/blog/wordpress-hosting-lowcost-vs-nolimit/"/>
-    <xhtml:link rel="alternate" hreflang="sk" href="https://slevy-hosting-domeny.cz/sk/blog/wordpress-hosting-lowcost-vs-nolimit/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://slevy-hosting-domeny.cz/de/blog/wordpress-hosting-lowcost-vs-nolimit/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://slevy-hosting-domeny.cz/it/blog/wordpress-hosting-lowcost-vs-nolimit/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://slevy-hosting-domeny.cz/blog/wordpress-hosting-lowcost-vs-nolimit/"/>
   </url>
 
   <!-- Blog Post: VPS ON vs VPS SSD -->
@@ -232,13 +225,6 @@
     <lastmod>2026-02-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://slevy-hosting-domeny.cz/blog/vps-on-vs-vps-ssd/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://slevy-hosting-domeny.cz/en/blog/vps-on-vs-vps-ssd/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://slevy-hosting-domeny.cz/pl/blog/vps-on-vs-vps-ssd/"/>
-    <xhtml:link rel="alternate" hreflang="sk" href="https://slevy-hosting-domeny.cz/sk/blog/vps-on-vs-vps-ssd/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://slevy-hosting-domeny.cz/de/blog/vps-on-vs-vps-ssd/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://slevy-hosting-domeny.cz/it/blog/vps-on-vs-vps-ssd/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://slevy-hosting-domeny.cz/blog/vps-on-vs-vps-ssd/"/>
   </url>
 
   <!-- Blog Post: How to choose a domain -->
@@ -247,13 +233,6 @@
     <lastmod>2026-02-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="cs" href="https://slevy-hosting-domeny.cz/blog/jak-vybrat-domenu-a-neudelat-chybu/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://slevy-hosting-domeny.cz/en/blog/jak-vybrat-domenu-a-neudelat-chybu/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://slevy-hosting-domeny.cz/pl/blog/jak-vybrat-domenu-a-neudelat-chybu/"/>
-    <xhtml:link rel="alternate" hreflang="sk" href="https://slevy-hosting-domeny.cz/sk/blog/jak-vybrat-domenu-a-neudelat-chybu/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://slevy-hosting-domeny.cz/de/blog/jak-vybrat-domenu-a-neudelat-chybu/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://slevy-hosting-domeny.cz/it/blog/jak-vybrat-domenu-a-neudelat-chybu/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://slevy-hosting-domeny.cz/blog/jak-vybrat-domenu-a-neudelat-chybu/"/>
   </url>
 
   <!-- Blog Post: EN -->
@@ -294,5 +273,74 @@
     <lastmod>2026-02-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <!-- About -->
+  <url>
+    <loc>https://slevy-hosting-domeny.cz/about/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://slevy-hosting-domeny.cz/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://slevy-hosting-domeny.cz/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://slevy-hosting-domeny.cz/pl/about/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://slevy-hosting-domeny.cz/sk/about/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://slevy-hosting-domeny.cz/de/about/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://slevy-hosting-domeny.cz/it/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://slevy-hosting-domeny.cz/about/"/>
+  </url>
+
+  <!-- Contact -->
+  <url>
+    <loc>https://slevy-hosting-domeny.cz/contact/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://slevy-hosting-domeny.cz/contact/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://slevy-hosting-domeny.cz/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://slevy-hosting-domeny.cz/pl/contact/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://slevy-hosting-domeny.cz/sk/contact/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://slevy-hosting-domeny.cz/de/contact/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://slevy-hosting-domeny.cz/it/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://slevy-hosting-domeny.cz/contact/"/>
+  </url>
+
+  <!-- Privacy policy (Czech only) -->
+  <url>
+    <loc>https://slevy-hosting-domeny.cz/privacy/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+
+  <!-- Blog Post: Vedos a WEDOS slevový kód -->
+  <url>
+    <loc>https://slevy-hosting-domeny.cz/blog/vedos-wedos-slevovy-kod/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Blog Post: NoLimit hosting -->
+  <url>
+    <loc>https://slevy-hosting-domeny.cz/blog/nolimit-hosting-nolimit-ai2/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Blog Post: Nejlevnější domény -->
+  <url>
+    <loc>https://slevy-hosting-domeny.cz/blog/nejlevnejsi-domeny/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Blog Post: SK VEDOS zľavový kód -->
+  <url>
+    <loc>https://slevy-hosting-domeny.cz/sk/blog/vedos-zlavovy-kod/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>

@@ -5,7 +5,16 @@ export const translations = {
     title: 'Aktuální slevové kupóny na Vedos.cz',
     subtitle: 'Využijte aktuální slevové kupóny a ušetřete na webhostingu, doménách a dalších službách.',
     cta: 'Přejít na Vedos.cz',
-    homeTitle: "Vedos Slevové Kupóny 2026 - Hosting AI² −30 %, Domény −50 %, VPS ON a VPS SSD",
+    homeTitle: "Vedos slevový kód {month}: Hosting AI² −30 %, domény −50 %",
+    homeDescription: "Platné slevové kódy a kupóny Vedos (WEDOS) na {month}: Hosting AI² a Mailhosting AI² −30 %, domény −50 %, VPS ON −33 %, VPS SSD a Disk −25 %. Ověřené kódy s datem platnosti.",
+    homeSeo: {
+      heading: "Vedos a WEDOS slevové kódy: jak ušetřit na hostingu",
+      paragraphs: [
+        "VEDOS (vedos.cz) je značka hostingových služeb české společnosti WEDOS. Slevové kódy proto najdete pod oběma názvy – ať hledáte „vedos sleva“, nebo „wedos slevový kupón“, jde o stejné služby a stejné kupóny. Na této stránce držíme jen kódy, které jsme ověřili přímo v objednávkovém formuláři, a u každého uvádíme datum platnosti.",
+        "Největší úsporu dnes nabízí Hosting AI², nová generace webhostingu, která v prosinci 2026 nahradila Webhosting NoLimit, WordPress hosting i WEDOS Website. S kódem ušetříte 30 % na tarifech LowCost AI², NoLimit AI² i Extra AI². Stejně velká sleva platí na firemní e-mail Mailhosting AI² Individual. Domény .online, .store, .tech, .site, .website, .space a .fun pořídíte s kupónem o 50 % levněji a na virtuální servery VPS ON a VPS SSD ušetříte 33 %, resp. 25 %.",
+        "Jak kód použít: otevřete nabídku tlačítkem u kupónu, vyberte tarif a v souhrnu objednávky klikněte na „Mám slevový kód“. Vložte kód, klikněte na Uplatnit a sleva se hned propíše do ceny. Kupóny jsou určené pro nové objednávky; na prodloužení stávajících služeb slouží samostatný kód na prodloužení."
+      ]
+    },
     skipToContent: 'Přeskočit na obsah',
     privacyPolicy: 'Ochrana osobních údajů',
     discountCode: 'Slevový kód',
@@ -24,6 +33,8 @@ export const translations = {
       links: {
         home: 'Domů',
         blog: 'Blog',
+        about: 'O projektu',
+        contact: 'Kontakt',
         privacy: 'Ochrana osobních údajů'
       },
       servicesTitle: 'Další služby',
@@ -192,7 +203,16 @@ export const translations = {
     title: 'Current Discount Coupons for Vedos.cz',
     subtitle: 'Use current discount coupons and save on web hosting, domains, and other services.',
     cta: 'Go to Vedos.cz',
-    homeTitle: "Vedos Discount Coupons 2026 - Hosting AI² 30% off, Domains 50% off, VPS ON and VPS SSD",
+    homeTitle: "Vedos discount code {month}: Hosting AI² 30% off, domains 50% off",
+    homeDescription: "Valid Vedos (WEDOS) discount codes and coupons for {month}: Hosting AI² and Mailhosting AI² 30% off, domains 50% off, VPS ON 33% off, VPS SSD and Disk 25% off. Verified codes with expiry dates.",
+    homeSeo: {
+      heading: "Vedos and WEDOS discount codes: how to save on hosting",
+      paragraphs: [
+        "VEDOS (vedos.cz) is the hosting brand of the Czech company WEDOS, so discount codes circulate under both names – whether you search for a \"vedos discount code\" or a \"wedos coupon\", it is the same services and the same coupons. We only list codes that we have verified in the order form, each with its expiry date.",
+        "The biggest saving today is on Hosting AI², the new generation of web hosting that replaced Webhosting NoLimit, WordPress hosting and WEDOS Website in December 2026. The code takes 30% off the LowCost AI², NoLimit AI² and Extra AI² plans, and the same discount applies to Mailhosting AI² Individual business email. Domains .online, .store, .tech, .site, .website, .space and .fun are 50% off, and VPS ON and VPS SSD servers 33% and 25% off.",
+        "How to use a code: open the offer with the button next to the coupon, choose a plan and open the discount code field in the order summary. Paste the code, confirm it and the discount shows up in the price straight away. Coupons are meant for new orders; renewals of existing services have a separate renewal code."
+      ]
+    },
     skipToContent: 'Skip to main content',
     privacyPolicy: 'Privacy Policy',
     discountCode: 'Discount code',
@@ -211,6 +231,8 @@ export const translations = {
       links: {
         home: 'Home',
         blog: 'Blog',
+        about: 'About',
+        contact: 'Contact',
         privacy: 'Privacy Policy'
       },
       servicesTitle: 'Other services',
@@ -379,7 +401,16 @@ export const translations = {
     title: 'Aktualne kupony rabatowe na Vedos.cz',
     subtitle: 'Skorzystaj z aktualnych kuponów rabatowych i zaoszczędź na hostingu, domenach i innych usługach.',
     cta: 'Przejdź do Vedos.cz',
-    homeTitle: "Kupony rabatowe Vedos 2026 - Hosting AI² -30%, Domeny -50%, VPS ON i VPS SSD",
+    homeTitle: "Kod rabatowy Vedos {month}: Hosting AI² -30%, domeny -50%",
+    homeDescription: "Aktualne kody rabatowe i kupony Vedos (WEDOS) na {month}: Hosting AI² i Mailhosting AI² -30%, domeny -50%, VPS ON -33%, VPS SSD i Disk -25%. Sprawdzone kody z datą ważności.",
+    homeSeo: {
+      heading: "Kody rabatowe Vedos i WEDOS: jak zaoszczędzić na hostingu",
+      paragraphs: [
+        "VEDOS (vedos.cz) to marka usług hostingowych czeskiej firmy WEDOS, dlatego kody rabatowe krążą pod obiema nazwami – to te same usługi i te same kupony. Publikujemy wyłącznie kody sprawdzone w formularzu zamówienia, każdy z datą ważności.",
+        "Największą oszczędność daje dziś Hosting AI², nowa generacja hostingu, która w grudniu 2026 zastąpiła Webhosting NoLimit, hosting WordPress i WEDOS Website. Kod obniża cenę planów LowCost AI², NoLimit AI² i Extra AI² o 30%, tak samo jak poczty firmowej Mailhosting AI² Individual. Domeny .online, .store, .tech, .site, .website, .space i .fun są tańsze o 50%, a serwery VPS ON i VPS SSD o 33% i 25%.",
+        "Jak użyć kodu: otwórz ofertę przyciskiem przy kuponie, wybierz plan i w podsumowaniu zamówienia kliknij pole kodu rabatowego. Wklej kod, zatwierdź i rabat od razu pojawi się w cenie. Kupony są przeznaczone dla nowych zamówień."
+      ]
+    },
     skipToContent: 'Przejdź do treści',
     privacyPolicy: 'Polityka prywatności',
     discountCode: 'Kod rabatowy',
@@ -398,6 +429,8 @@ export const translations = {
       links: {
         home: 'Strona główna',
         blog: 'Blog',
+        about: 'O projekcie',
+        contact: 'Kontakt',
         privacy: 'Polityka prywatności'
       },
       servicesTitle: 'Inne usługi',
@@ -565,7 +598,16 @@ export const translations = {
     title: 'Aktuálne zľavové kupóny na Vedos.cz',
     subtitle: 'Využite aktuálne zľavové kupóny a ušetrite na webhostingu, doménach a ďalších službách.',
     cta: 'Prejsť na Vedos.cz',
-    homeTitle: "Vedos Zľavové Kupóny 2026 - Hosting AI² −30 %, Domény −50 %, VPS ON a VPS SSD",
+    homeTitle: "Vedos zľavový kód {month}: Hosting AI² −30 %, domény −50 %",
+    homeDescription: "Platné zľavové kódy a kupóny Vedos (WEDOS) na {month}: Hosting AI² a Mailhosting AI² −30 %, domény −50 %, VPS ON −33 %, VPS SSD a Disk −25 %. Overené kódy s dátumom platnosti.",
+    homeSeo: {
+      heading: "Vedos a WEDOS zľavové kódy: ako ušetriť na hostingu",
+      paragraphs: [
+        "VEDOS (vedos.cz) je značka hostingových služieb českej spoločnosti WEDOS. Zľavové kódy preto nájdete pod oboma názvami – či hľadáte „vedos zľavový kód“, alebo „wedos zľava“, ide o rovnaké služby a rovnaké kupóny. Na tejto stránke držíme iba kódy, ktoré sme overili priamo v objednávkovom formulári, a pri každom uvádzame dátum platnosti.",
+        "Najväčšiu úsporu dnes ponúka Hosting AI², nová generácia webhostingu, ktorá v decembri 2026 nahradila Webhosting NoLimit, WordPress hosting aj WEDOS Website. S kódom ušetríte 30 % na tarifoch LowCost AI², NoLimit AI² aj Extra AI². Rovnaká zľava platí na firemný e-mail Mailhosting AI² Individual. Domény .online, .store, .tech, .site, .website, .space a .fun získate s kupónom o 50 % lacnejšie a na virtuálne servery VPS ON a VPS SSD ušetríte 33 %, resp. 25 %.",
+        "Ako kód použiť: otvorte ponuku tlačidlom pri kupóne, vyberte tarif a v súhrne objednávky otvorte pole pre zľavový kód. Vložte kód, potvrďte ho a zľava sa hneď prepíše do ceny. Kupóny sú určené pre nové objednávky; na predĺženie existujúcich služieb slúži samostatný kód na predĺženie."
+      ]
+    },
     skipToContent: 'Preskočiť na obsah',
     privacyPolicy: 'Ochrana osobných údajov',
     discountCode: 'Zľavový kód',
@@ -584,6 +626,8 @@ export const translations = {
       links: {
         home: 'Domov',
         blog: 'Blog',
+        about: 'O projekte',
+        contact: 'Kontakt',
         privacy: 'Ochrana osobných údajov'
       },
       servicesTitle: 'Ďalšie služby',
@@ -751,7 +795,16 @@ export const translations = {
     title: 'Aktuelle Rabatt-Coupons für Vedos.cz',
     subtitle: 'Nutzen Sie aktuelle Rabatt-Coupons und sparen Sie bei Webhosting, Domains und anderen Dienstleistungen.',
     cta: 'Zu Vedos.cz',
-    homeTitle: "Vedos Rabatt-Coupons 2026 - Hosting AI² 30% Rabatt, Domains 50% Rabatt, VPS ON und VPS SSD",
+    homeTitle: "Vedos Gutscheincode {month}: Hosting AI² -30 %, Domains -50 %",
+    homeDescription: "Gültige Vedos (WEDOS) Gutscheincodes für {month}: Hosting AI² und Mailhosting AI² -30 %, Domains -50 %, VPS ON -33 %, VPS SSD und Disk -25 %. Geprüfte Codes mit Ablaufdatum.",
+    homeSeo: {
+      heading: "Vedos- und WEDOS-Gutscheincodes: so sparen Sie beim Hosting",
+      paragraphs: [
+        "VEDOS (vedos.cz) ist die Hosting-Marke des tschechischen Unternehmens WEDOS, deshalb kursieren Gutscheincodes unter beiden Namen – es sind dieselben Dienste und dieselben Gutscheine. Wir veröffentlichen nur Codes, die wir im Bestellformular geprüft haben, jeweils mit Ablaufdatum.",
+        "Am meisten sparen Sie derzeit bei Hosting AI², der neuen Webhosting-Generation, die im Dezember 2026 Webhosting NoLimit, WordPress-Hosting und WEDOS Website ersetzt hat. Der Code bringt 30 % Rabatt auf LowCost AI², NoLimit AI² und Extra AI² sowie auf die Business-E-Mail Mailhosting AI² Individual. Domains mit .online, .store, .tech, .site, .website, .space und .fun gibt es 50 % günstiger, VPS ON und VPS SSD 33 % bzw. 25 % günstiger.",
+        "So lösen Sie einen Code ein: Öffnen Sie das Angebot über die Schaltfläche beim Gutschein, wählen Sie einen Tarif und öffnen Sie in der Bestellübersicht das Feld für den Rabattcode. Code einfügen, bestätigen – der Rabatt erscheint sofort im Preis. Gutscheine gelten für Neubestellungen."
+      ]
+    },
     skipToContent: 'Zum Inhalt springen',
     privacyPolicy: 'Datenschutzerklärung',
     discountCode: 'Rabattcode',
@@ -770,6 +823,8 @@ export const translations = {
       links: {
         home: 'Startseite',
         blog: 'Blog',
+        about: 'Über uns',
+        contact: 'Kontakt',
         privacy: 'Datenschutzerklärung'
       },
       servicesTitle: 'Weitere Dienste',
@@ -938,7 +993,16 @@ export const translations = {
     title: 'Coupon Sconto Attuali per Vedos.cz',
     subtitle: 'Usa i coupon sconto attuali e risparmia su hosting web, domini e altri servizi.',
     cta: 'Vai a Vedos.cz',
-    homeTitle: "Coupon Sconto Vedos 2026 - Hosting AI² sconto 30%, Domini sconto 50%, VPS ON e VPS SSD",
+    homeTitle: "Codice sconto Vedos {month}: Hosting AI² -30%, domini -50%",
+    homeDescription: "Codici sconto e coupon Vedos (WEDOS) validi per {month}: Hosting AI² e Mailhosting AI² -30%, domini -50%, VPS ON -33%, VPS SSD e Disk -25%. Codici verificati con data di scadenza.",
+    homeSeo: {
+      heading: "Codici sconto Vedos e WEDOS: come risparmiare sull'hosting",
+      paragraphs: [
+        "VEDOS (vedos.cz) è il marchio di hosting dell'azienda ceca WEDOS, per questo i codici sconto circolano con entrambi i nomi: si tratta degli stessi servizi e degli stessi coupon. Pubblichiamo solo codici verificati nel modulo d'ordine, ciascuno con la sua data di scadenza.",
+        "Il risparmio maggiore oggi è su Hosting AI², la nuova generazione di hosting che a dicembre 2026 ha sostituito Webhosting NoLimit, l'hosting WordPress e WEDOS Website. Il codice dà il 30% di sconto sui piani LowCost AI², NoLimit AI² ed Extra AI² e sull'email aziendale Mailhosting AI² Individual. I domini .online, .store, .tech, .site, .website, .space e .fun costano il 50% in meno, i server VPS ON e VPS SSD rispettivamente il 33% e il 25% in meno.",
+        "Come usare un codice: apri l'offerta con il pulsante accanto al coupon, scegli il piano e nel riepilogo dell'ordine apri il campo del codice sconto. Incolla il codice, conferma e lo sconto compare subito nel prezzo. I coupon valgono per i nuovi ordini."
+      ]
+    },
     skipToContent: 'Vai al contenuto',
     privacyPolicy: 'Informativa sulla privacy',
     discountCode: 'Codice sconto',
@@ -957,6 +1021,8 @@ export const translations = {
       links: {
         home: 'Home',
         blog: 'Blog',
+        about: 'Chi siamo',
+        contact: 'Contatti',
         privacy: 'Informativa sulla privacy'
       },
       servicesTitle: 'Altri servizi',

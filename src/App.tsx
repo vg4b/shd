@@ -14,6 +14,8 @@ import MailhostingPage from './pages/MailhostingPage';
 import RenewalPage from './pages/RenewalPage';
 import BlackFridayPage from './pages/BlackFridayPage';
 import PrivacyPolicyPage from './pages/PrivacyPolicyPage';
+import AboutPage from './pages/AboutPage';
+import ContactPage from './pages/ContactPage';
 import BlogPage from './pages/BlogPage';
 import BlogPostPage from './pages/BlogPostPage';
 
@@ -34,6 +36,8 @@ const AppContent: React.FC = () => {
     { path: "renewal", element: <RenewalPage /> },
     { path: "black-friday", element: <BlackFridayPage /> },
     { path: "privacy", element: <PrivacyPolicyPage /> },
+    { path: "about", element: <AboutPage /> },
+    { path: "contact", element: <ContactPage /> },
     { path: "blog", element: <BlogPage /> },
     { path: "blog/:slug", element: <BlogPostPage /> }
   ];

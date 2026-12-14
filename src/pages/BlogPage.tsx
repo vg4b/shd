@@ -3,14 +3,20 @@ import { Link } from "react-router-dom";
 import Layout from "../components/Layout";
 import { useLanguage } from "../contexts/LanguageContext";
 import { blogPosts, getEstimatedReadingMinutes } from "../blog/posts";
+import { useSeo } from "../hooks/useSeo";
 
 const BlogPage: React.FC = () => {
   const { t, language } = useLanguage();
 
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = t("blog.pageTitle");
-  }, [t]);
+  }, []);
+  useSeo({
+    title: t("blog.pageTitle"),
+    description: t("blog.subtitle"),
+    path: "blog",
+    language,
+  });
 
   const withLanguage = (path: string) =>
     language === "cs" ? `/${path}` : `/${language}/${path}`;

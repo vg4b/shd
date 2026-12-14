@@ -4,6 +4,8 @@ import InfoTile from "../components/InfoTile";
 import { useLanguage } from "../contexts/LanguageContext";
 import { DiscountCoupon } from "../types";
 import { validCoupons } from "../coupons";
+import { translations } from "../i18n/translations";
+import { useSeo, currentMonthLabel, SITE_URL } from "../hooks/useSeo";
 
 const getLocalizedUrl = (baseUrl: string, language: string): string => {
   if (language === "cs") return baseUrl;
@@ -25,81 +27,15 @@ const HomePage: React.FC = () => {
     window.scrollTo(0, 0);
   }, []);
 
-  // SEO meta tags for homepage
-  useEffect(() => {
-    const title = t("homeTitle");
-    const description = t("subtitle");
-    const currentUrl = `https://slevy-hosting-domeny.cz${
-      language === "cs" ? "/" : `/${language}/`
-    }`;
+  const month = currentMonthLabel(language);
+  useSeo({
+    title: t("homeTitle").replace("{month}", month),
+    description: t("homeDescription").replace("{month}", month),
+    path: "",
+    language,
+  });
 
-    document.title = title;
-
-    // Update lang attribute
-    document.documentElement.lang = language;
-
-    // Update meta description
-    let metaDescription = document.querySelector('meta[name="description"]');
-    if (!metaDescription) {
-      metaDescription = document.createElement("meta");
-      metaDescription.setAttribute("name", "description");
-      document.head.appendChild(metaDescription);
-    }
-    metaDescription.setAttribute("content", description);
-
-    // Update canonical URL
-    let canonical = document.querySelector('link[rel="canonical"]');
-    if (!canonical) {
-      canonical = document.createElement("link");
-      canonical.setAttribute("rel", "canonical");
-      document.head.appendChild(canonical);
-    }
-    canonical.setAttribute("href", currentUrl);
-
-    // Update Open Graph tags
-    let ogTitle = document.querySelector('meta[property="og:title"]');
-    if (!ogTitle) {
-      ogTitle = document.createElement("meta");
-      ogTitle.setAttribute("property", "og:title");
-      document.head.appendChild(ogTitle);
-    }
-    ogTitle.setAttribute("content", title);
-
-    let ogDescription = document.querySelector(
-      'meta[property="og:description"]'
-    );
-    if (!ogDescription) {
-      ogDescription = document.createElement("meta");
-      ogDescription.setAttribute("property", "og:description");
-      document.head.appendChild(ogDescription);
-    }
-    ogDescription.setAttribute("content", description);
-
-    let ogUrl = document.querySelector('meta[property="og:url"]');
-    if (!ogUrl) {
-      ogUrl = document.createElement("meta");
-      ogUrl.setAttribute("property", "og:url");
-      document.head.appendChild(ogUrl);
-    }
-    ogUrl.setAttribute("content", currentUrl);
-
-    // Update locale
-    let ogLocale = document.querySelector('meta[property="og:locale"]');
-    if (!ogLocale) {
-      ogLocale = document.createElement("meta");
-      ogLocale.setAttribute("property", "og:locale");
-      document.head.appendChild(ogLocale);
-    }
-    const localeMap: Record<string, string> = {
-      cs: "cs_CZ",
-      en: "en_US",
-      sk: "sk_SK",
-      de: "de_DE",
-      pl: "pl_PL",
-      it: "it_IT",
-    };
-    ogLocale.setAttribute("content", localeMap[language] || "cs_CZ");
-  }, [t, language]);
+  const homeSeo = translations[language].homeSeo;
 
   const coupons: DiscountCoupon[] = [
     {
@@ -152,28 +88,32 @@ const HomePage: React.FC = () => {
           }`,
           description: t("subtitle"),
           inLanguage: language,
-          potentialAction: {
-            "@type": "SearchAction",
-            target: `https://slevy-hosting-domeny.cz${
-              language === "cs" ? "/" : `/${language}/`
-            }?q={search_term_string}`,
-            "query-input": "required name=search_term_string",
-          },
         })}
       </script>
       <script type="application/ld+json">
         {JSON.stringify({
           "@context": "https://schema.org",
           "@type": "Organization",
+          "@id": `${SITE_URL}/#organization`,
           name: "Slevy Hosting Domény",
-          url: "https://slevy-hosting-domeny.cz",
-          logo: "https://slevy-hosting-domeny.cz/android-chrome-512x512.png",
+          url: SITE_URL,
+          logo: `${SITE_URL}/android-chrome-512x512.png`,
           description:
-            "Aktuální slevové kupóny na Vedos.cz webhosting, VPS servery, domény a další služby",
-          sameAs: ["https://vedos.cz"],
+            "Ověřené slevové kódy a kupóny na služby Vedos.cz (WEDOS): Hosting AI², Mailhosting AI², domény, VPS a Disk.",
+          email: "shd@fixweb.cz",
+          founder: { "@type": "Person", name: "Václav Gabriel" },
+          address: {
+            "@type": "PostalAddress",
+            streetAddress: "Krkoškova 37",
+            addressLocality: "Brno",
+            addressCountry: "CZ",
+          },
+          sameAs: ["https://fixweb.cz"],
           contactPoint: {
             "@type": "ContactPoint",
             contactType: "customer service",
+            email: "shd@fixweb.cz",
+            url: `${SITE_URL}/contact/`,
             availableLanguage: [
               "Czech",
               "English",
@@ -346,6 +286,13 @@ const HomePage: React.FC = () => {
           internalLink="/renewal"
         />
       </div>
+
+      <section className="seo-content mt-5">
+        <h2 className="h3 mb-3">{homeSeo.heading}</h2>
+        {homeSeo.paragraphs.map((para) => (
+          <p key={para}>{para}</p>
+        ))}
+      </section>
     </Layout>
   );
 };

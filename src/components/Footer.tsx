@@ -35,6 +35,16 @@ const Footer: React.FC = () => {
                 </Link>
               </li>
               <li>
+                <Link to="" onClick={(e) => { e.preventDefault(); navigateWithLanguage('about'); }}>
+                  {t('footer.links.about')}
+                </Link>
+              </li>
+              <li>
+                <Link to="" onClick={(e) => { e.preventDefault(); navigateWithLanguage('contact'); }}>
+                  {t('footer.links.contact')}
+                </Link>
+              </li>
+              <li>
                 <Link to="" onClick={(e) => { e.preventDefault(); navigateWithLanguage('privacy'); }}>
                   {t('footer.links.privacy')}
                 </Link>
