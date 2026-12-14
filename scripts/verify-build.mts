@@ -128,9 +128,12 @@ for (const [, link] of llms.matchAll(/\]\((https:\/\/slevy-hosting-domeny\.cz[^)
 }
 const robots = fs.readFileSync(path.join(buildDir, 'robots.txt'), 'utf8');
 if (!robots.includes(`Sitemap: ${SITE}/sitemap.xml`)) fail('robots.txt: missing Sitemap line');
-const seznam = path.join(buildDir, 'seznam-wmt-Am0y3iRbRrjJdR1JTviYfDE7tv3qSQQ2.txt');
-if (!fs.existsSync(seznam) || fs.readFileSync(seznam, 'utf8').trim() !== 'Am0y3iRbRrjJdR1JTviYfDE7tv3qSQQ2') {
-  fail('Seznam Webmaster verification file missing or wrong');
+// Seznam Webmaster verification: seznam-wmt-<token>.txt must contain exactly <token>
+const seznamFiles = fs.readdirSync(buildDir).filter((name) => /^seznam-wmt-\w+\.txt$/.test(name));
+if (seznamFiles.length === 0) fail('Seznam Webmaster verification file missing');
+for (const name of seznamFiles) {
+  const token = name.slice('seznam-wmt-'.length, -'.txt'.length);
+  if (fs.readFileSync(path.join(buildDir, name), 'utf8').trim() !== token) fail(`${name}: content does not match token`);
 }
 
 if (failures.length) {
