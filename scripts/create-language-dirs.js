@@ -4,6 +4,8 @@ const path = require("path");
 const languages = ["cs", "en", "pl", "sk", "de", "it"];
 const routes = [
   "",
+  "hosting-ai",
+  // Legacy routes kept so old links still resolve (they render Hosting AI²)
   "webhosting-nolimit",
   "webhosting-lowcost",
   "domains",

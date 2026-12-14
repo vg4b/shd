@@ -103,17 +103,9 @@ const HomePage: React.FC = () => {
 
   const coupons: DiscountCoupon[] = [
     {
-      description: t("coupons.blackFriday") + ":",
-      code: validCoupons.blackFriday.code,
-      validUntil: validCoupons.blackFriday.validUntil,
-    },
-    {
-      description: t("coupons.wordpressHosting") + ":",
-      code: validCoupons.wordpressHosting.code,
-    },
-    {
-      description: t("coupons.webhostingNoLimit") + ":",
-      code: validCoupons.webhostingNoLimit.code,
+      description: t("coupons.hostingAi") + ":",
+      code: validCoupons.hostingAi.code,
+      validUntil: validCoupons.hostingAi.validUntil,
     },
     {
       description: t("coupons.domains") + ":",
@@ -126,10 +118,6 @@ const HomePage: React.FC = () => {
     {
       description: t("coupons.vpsSsd") + ":",
       code: validCoupons.vpsSsd.code,
-    },
-    {
-      description: t("coupons.website") + ":",
-      code: validCoupons.website.code,
     },
     {
       description: t("coupons.disk") + ":",
@@ -264,16 +252,12 @@ const HomePage: React.FC = () => {
             <div className="hero-coupons">
               <h3 className="h5 mb-3 text-white-50">{t("topCoupons")}</h3>
               <div className="hero-coupon-item">
-                <span>{t("services.blackFriday.title")}</span>
-                <span className="hero-coupon-code">{validCoupons.blackFriday.code}</span>
+                <span>{t("services.hostingAi.title")}</span>
+                <span className="hero-coupon-code">{validCoupons.hostingAi.code}</span>
               </div>
               <div className="hero-coupon-item">
-                <span>{t("services.wordpressHosting.title")}</span>
-                <span className="hero-coupon-code">{validCoupons.wordpressHosting.code}</span>
-              </div>
-              <div className="hero-coupon-item">
-                <span>{t("services.webhostingNoLimit.title")}</span>
-                <span className="hero-coupon-code">{validCoupons.webhostingNoLimit.code}</span>
+                <span>{t("services.mailhosting.title")}</span>
+                <span className="hero-coupon-code">{validCoupons.mailhosting.code}</span>
               </div>
               <div className="hero-coupon-item">
                 <span>{t("services.vpsOn.title")}</span>
@@ -290,38 +274,16 @@ const HomePage: React.FC = () => {
 
       <div className="row">
         <InfoTile
-          title={t("services.blackFriday.title")}
-          content={t("services.blackFriday.content")}
+          title={t("services.hostingAi.title")}
+          content={t("services.hostingAi.content")}
           icon="hosting"
           recommended
           recommendedLabel={t("recommended")}
           discountCode={{
-            code: validCoupons.blackFriday.code,
-            validUntil: validCoupons.blackFriday.validUntil,
+            code: validCoupons.hostingAi.code,
+            validUntil: validCoupons.hostingAi.validUntil,
           }}
-          internalLink="/black-friday"
-        />
-        <InfoTile
-          title={t("services.wordpressHosting.title")}
-          content={t("services.wordpressHosting.content")}
-          icon="hosting"
-          recommended
-          recommendedLabel={t("recommended")}
-          discountCode={{
-            code: validCoupons.wordpressHosting.code,
-            validUntil: validCoupons.wordpressHosting.validUntil,
-          }}
-          internalLink="/wordpress-hosting"
-        />
-        <InfoTile
-          title={t("services.webhostingNoLimit.title")}
-          content={t("services.webhostingNoLimit.content")}
-          icon="hosting"
-          discountCode={{
-            code: validCoupons.webhostingNoLimit.code,
-            validUntil: validCoupons.webhostingNoLimit.validUntil,
-          }}
-          internalLink="/webhosting-nolimit"
+          internalLink="/hosting-ai"
         />
         <InfoTile
           title={t("services.domains.title")}
@@ -352,16 +314,6 @@ const HomePage: React.FC = () => {
             validUntil: validCoupons.vpsSsd.validUntil,
           }}
           internalLink="/vps-ssd"
-        />
-        <InfoTile
-          title={t("services.website.title")}
-          content={t("services.website.content")}
-          icon="website"
-          discountCode={{
-            code: validCoupons.website.code,
-            validUntil: validCoupons.website.validUntil,
-          }}
-          internalLink="/website"
         />
         <InfoTile
           title={t("services.disk.title")}

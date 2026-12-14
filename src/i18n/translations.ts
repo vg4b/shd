@@ -5,7 +5,7 @@ export const translations = {
     title: 'Aktuální slevové kupóny na Vedos.cz',
     subtitle: 'Využijte aktuální slevové kupóny a ušetřete na webhostingu, doménách a dalších službách.',
     cta: 'Přejít na Vedos.cz',
-    homeTitle: 'Vedos Slevové Kupóny 2026 - Až 70% Sleva na Webhosting, VPS ON, VPS SSD a Domény',
+    homeTitle: "Vedos Slevové Kupóny 2026 - Hosting AI² −30 %, Domény −50 %, VPS ON a VPS SSD",
     skipToContent: 'Přeskočit na obsah',
     privacyPolicy: 'Ochrana osobních údajů',
     discountCode: 'Slevový kód',
@@ -54,16 +54,13 @@ export const translations = {
       notFoundText: 'Zkuste si vybrat některý z článků v blogu.'
     },
     coupons: {
-      webhostingNoLimit: 'Webhosting NoLimit a Extra sleva 70 %',
-      webhostingLowCost: 'Webhosting LowCost, NoLimit a Extra sleva 60 %',
+      hostingAi: "Hosting AI² (LowCost, NoLimit, Extra) sleva 30 %",
       domains: '50% sleva na domény (.EU, .ONLINE, .STORE, .TECH, .SITE, .WEBSITE, .SPACE, .FUN)',
       vpsOn: 'VPS ON sleva 33 %',
       vpsSsd: 'VPS SSD sleva 25 %',
-      wordpressHosting: 'WordPress hosting (WP LowCost + WP NoLimit) sleva 50 %',
-      website: 'VEDOS WebSite sleva 50 %',
       // cd: 'VEDOS CD sleva 25 %',
       disk: 'VEDOS Disk sleva 25 %',
-      mailhosting: 'Mailhosting sleva 50 %',
+      mailhosting: "Mailhosting AI² Individual sleva 30 %",
       blackFriday: 'Black Friday: Webhosting NoLimit sleva 80 % (kupón BF26)',
       renewal: 'Sleva na PRODLOUŽENÍ',
       renewalInfo: {
@@ -74,15 +71,10 @@ export const translations = {
       allCodes: 'Dostupné Slevové Kódy'
     },
     services: {
-      webhostingNoLimit: {
-        title: 'Webhosting NoLimit',
-        content: 'Nejprodávanější a nejoblíbenější webhosting v České republice, ideální pro WordPress, e-shopy a náročnější projekty. Neomezený prostor, stabilní výkon a nonstop podpora.',
-        cta: 'Objednat se slevou 70%'
-      },
-      webhostingLowCost: {
-        title: 'Webhosting LowCost a NoLimit',
-        content: 'Sleva 60% na Webhosting LowCost a NoLimit - ideální řešení pro menší i větší projekty.',
-        cta: 'Objednat se slevou 60%'
+      hostingAi: {
+        title: "Hosting AI²",
+        content: "Nová generace hostingu od VEDOS, která nahradila Webhosting, WordPress hosting i WEDOS Website. Tarify LowCost AI², NoLimit AI² a Extra AI² s ochranou WEDOS.protection, CDN v ceně, zálohami, e-mailem na vlastní doméně a tvorbou webu pomocí AI. Nyní se slevou 30 %.",
+        cta: "Objednat Hosting AI² se slevou 30 %"
       },
       domains: {
         title: 'Domény',
@@ -99,16 +91,6 @@ export const translations = {
         content: 'Výkonné virtuální servery s vyhrazeným výkonem a SSD disky. Garantovaný výkon a dostupnost pro vaše náročné projekty.',
         cta: 'Získat VPS SSD se slevou 25%'
       },
-      wordpressHosting: {
-        title: 'WordPress hosting',
-        content: 'Speciální 50% sleva na WordPress hosting WP LowCost a WP NoLimit. Ideální volba pro rychlé a bezpečné WordPress weby s českou podporou.',
-        cta: 'Získat WordPress hosting se slevou 50%'
-      },
-      website: {
-        title: 'VEDOS WebSite',
-        content: 'Vytvořte si vlastní web jednoduše a rychle. Nyní se slevou 50% na službu VEDOS WebSite.',
-        cta: 'Vytvořit web se slevou 50%'
-      },
       // cd: {
       //   title: 'VEDOS CD',
       //   content: 'Cloudové úložiště pro vaše data. Využijte 25% slevu na VEDOS CD služby.',
@@ -120,9 +102,9 @@ export const translations = {
         cta: 'Získat se slevou 25%'
       },
       mailhosting: {
-        title: 'Mailhosting',
-        content: 'Moderní e-mail na vlastní doméně s českou podporou. Stabilní a bezpečná služba s daty uloženými výhradně v datacentru v ČR.',
-        cta: 'Získat mailhosting se slevou 50%'
+        title: "Mailhosting AI² Individual",
+        content: "Firemní e-mail nové generace na vlastní doméně: neomezený počet schránek bez poplatku za uživatele, 90 dní záloh, ochrana WEDOS.mx a MCP konektor pro Claude či ChatGPT. Sleva 30 % (neplatí pro tarif Business).",
+        cta: "Získat mailhosting se slevou 30 %"
       },
       blackFriday: {
         title: 'Black Friday 2026',
@@ -157,28 +139,21 @@ export const translations = {
       above: 'výše',
       faqTitle: 'Nejčastější otázky',
       long: {
-        webhostingNoLimit: 'Webhosting NoLimit je ideální volba pro projekty, které potřebují vyvážený poměr výkonu, stability a ceny. Díky neomezenému prostoru a vysoké dostupnosti zvládne WordPress, WooCommerce i náročnější redakční systémy. V kombinaci s pravidelnými slevovými akcemi jde o jednu z nejvýhodnějších nabídek na trhu.\n\nV rámci balíčku získáte moderní technologii, českou podporu a transparentní ceník bez skrytých poplatků. Přenést web k poskytovateli je snadné a většinu běžných webů zprovozníte během několika minut.',
-        webhostingLowCost: 'LowCost i NoLimit pokrývají potřeby většiny webů. LowCost je skvělý začátek pro osobní stránky, blogy a menší firemní weby. Pokud plánujete růst, zvažte NoLimit se silnější konfigurací a lepšími parametry pro databáze a PHP.\n\nSlevové kódy pravidelně zlevňují jak zřizovací poplatek, tak první fakturační období, díky čemuž ušetříte hned na startu.',
+        hostingAi: "Hosting AI² je nová generace webhostingu od VEDOS. Od 14. 12. 2026 nahrazuje původní Webhosting (LowCost, NoLimit, Extra), WordPress hosting (WP LowCost, WP NoLimit) i službu WEDOS Website – vše je teď v jednom produktu. Vybírat můžete ze tří tarifů: LowCost AI² pro menší weby (od 77 Kč měsíčně bez DPH při roční platbě), NoLimit AI² s neomezeným prostorem, Git deployem, stagingem a automatickou migrací webu a Extra AI² s Node.js a nejvyšším výkonem PHP.\n\nVe všech tarifech je v ceně ochrana WEDOS.protection NoLimit (DDoS, WAF, ochrana proti botům), CDN bez limitu přenosů, automatické HTTPS certifikáty, pravidelné zálohy a e-mail na vlastní doméně. WordPress nainstalujete jedním kliknutím včetně LiteSpeed Cache. Od tarifu NoLimit AI² můžete web vytvářet a upravovat pomocí umělé inteligence a propojit hosting s asistenty jako ChatGPT nebo Claude přes MCP server.\n\nSe slevovým kódem ušetříte 30 % na tarifech LowCost AI², NoLimit AI² i Extra AI². Sleva neplatí pro multihosting WMS AI².",
         vpsOn: 'VPS ON je flexibilní řešení s možností nastavit parametry na míru – CPU, RAM i disk (100% SSD). Běží na ověřené infrastruktuře OpenNebula a hodí se pro aplikace, které vyžadují izolované prostředí, přístup root a možnost škálování.\n\nSleva Vám umožní otestovat produkční prostředí za nižší náklady a následně škálovat podle potřeby.',
         vpsSsd: 'VPS SSD nabízí vyvážený poměr ceny a výkonu s garantovanými parametry v rámci modulů. Je ideální pro projekty, které vyžadují stabilní a predikovatelné prostředí. Díky SSD diskům jsou operace velmi rychlé.\n\nSleva se vztahuje na zřízení služby a umožňuje Vám začít s profesionálním virtuálním serverem za minimální náklady.',
-        wordpressHosting: 'WordPress hosting WP LowCost a WP NoLimit je navržený speciálně pro rychlý provoz WordPress webů. Se slevou 50 % snadno spustíte blog, firemní web i e-shop na optimalizované infrastruktuře.\n\nSoučástí řešení je jednoduchá správa, stabilní výkon a prostředí připravené pro moderní WordPress.',
         domains: 'Registrace domény je prvním krokem k vlastnímu webu. S naší slevou získáte oblíbené koncovky jako .EU, .ONLINE nebo .STORE za zlomek běžné ceny. Výhodná cena platí pro první rok registrace a umožní Vám rezervovat si vysněný název bez velkých investic.\n\nKe každé doméně navíc získáte základní správu DNS a možnost snadného propojení s dalšími službami Vedos.',
-        website: 'VEDOS WebSite umožňuje rychlé sestavení webu bez programování. Vyberete si šablonu, upravíte obsah a publikujete. Řešení je ideální pro živnostníky a malé firmy, které chtějí být online bez zbytečné složitosti.\n\nDíky akční slevě získáte profesionálně vypadající web za zlomek ceny oproti zakázkovému vývoji.',
         disk: 'VEDOS Disk je bezpečné vzdálené úložiště pro zálohy a archivaci. Přístup přes FTP, rsync, SMB, SVN či Git umožňuje snadnou integraci do Vašich procesů. Vhodné pro firmy i jednotlivce, kteří potřebují spolehlivý prostor mimo vlastní infrastrukturu.\n\nSlevový kód sníží náklady na dlouhodobé uchovávání dat.',
-        mailhosting: 'Mailhosting na vlastní doméně posílí profesionální prezentaci firmy. Služba nabízí moderní webmail, antivirovou a antispamovou ochranu a data uložená v ČR. Snadno přidáte další schránky a nastavíte přesměrování či aliasy.\n\nSe slevou vyřešíte firemní e-mail rychle a levně.',
+        mailhosting: "Mailhosting AI² je nová generace firemního e-mailu na vlastní doméně. Tarif Individual stojí 50 Kč měsíčně bez DPH za doménu při roční platbě a zahrnuje 5 GB prostoru (rozšiřitelné až na 505 GB), neomezený počet schránek, aliasů a uživatelů bez poplatku za uživatele a odeslání až 500 e-mailů denně.\n\nSoučástí je antispamová a antivirová ochrana WEDOS.mx, denní zálohy uchovávané 90 dní, ActiveSync, kalendáře a kontakty, dvoufázové ověření a postkvantové šifrování. Přes MCP konektor můžete poštu prohledávat, shrnovat nebo připravovat odpovědi s pomocí asistentů jako Claude či ChatGPT. Migrace z Gmailu, Seznamu nebo jiného IMAP serveru je snadná.\n\nSlevový kód dává 30 % slevu na tarif Individual. Na tarif Business se sleva nevztahuje.",
         blackFriday: 'Black Friday je nejvýhodnější chvíle v roce, kdy spustit nový web nebo přesunout ten stávající. Webhosting NoLimit – nejprodávanější hosting v Česku s neomezeným prostorem a podporou 24/7 – získáte se slevou 80 % na první rok. NoLimit WP pro WordPress je zlevněný o 60 %, Webhosting Extra o 60 %, Extra WP o 40 %, mailhosting, VPS ON, VPS SSD a Disk o 30 % a dedikované servery o 10 %.\n\nNa stránce Black Friday se kupón BF26 při objednávce vloží automaticky. Zlevněné jsou i domény: .online, .store a .tech za 10 Kč na první rok (kupóny BF26NLN, BF26STR, BF26TCH) a .eu se slevou 40 % (kupón BF26EU). Slevy platí na nové služby a pouze na první fakturační období.',
         renewal: 'Se slevou na prodloužení ušetříte při zachování stávajících parametrů služeb. Vhodné pro dlouhodobé projekty, kde se vyplatí stabilita a kontinuální provoz bez výpadků. Sledujte newsletter – často obsahuje výhodné kódy na více prodloužení.'
       },
       faqs: {
-        webhostingNoLimit: [
-          { q: 'Pro koho je NoLimit vhodný?', a: 'Pro firemní weby, blogy, magazíny i menší e‑shopy na WordPressu. Nabízí dostatek výkonu a neomezený prostor.' },
-          { q: 'Lze přejít z LowCost na NoLimit?', a: 'Ano, přechod je možný kdykoliv. Parametry lze navýšit bez výpadku provozu.' },
-          { q: 'Podporujete HTTPS a zálohy?', a: 'Ano, k dispozici je Let’s Encrypt/SSL a pravidelné zálohy dle podmínek služby.' }
-        ],
-        webhostingLowCost: [
-          { q: 'Stačí LowCost pro menší web?', a: 'Ano, pro osobní stránky a menší firemní weby je ideální. Při růstu lze přejít na NoLimit.' },
-          { q: 'Jak uplatním slevu?', a: 'Při objednávce vložte kód do košíku a potvrďte. Sleva se ihned projeví.' },
-          { q: 'Je migrace webu složitá?', a: 'Většina CMS má jednoduchý postup. V případě potřeby Vám poradí podpora.' }
+        hostingAi: [
+          { q: "Co se stalo s Webhostingem a WordPress hostingem?", a: "Od 14. 12. 2026 je VEDOS už neprodává. Nahradil je Hosting AI², který v jednom produktu spojuje klasický webhosting, WordPress hosting i tvorbu webu bez programování. Původní slevové kupóny na tyto služby už neplatí." },
+          { q: "Na které tarify sleva 30 % platí?", a: "Na tarify LowCost AI², NoLimit AI² a Extra AI². Nevztahuje se na multihosting WMS AI²." },
+          { q: "Mohu na Hosting AI² provozovat WordPress?", a: "Ano. WordPress se instaluje jedním kliknutím i s LiteSpeed Cache. Od tarifu NoLimit AI² je k dispozici automatická migrace existujícího webu, Git deploy a staging." },
+          { q: "Co umí AI a MCP server?", a: "Od tarifu NoLimit AI² můžete web vytvořit nebo upravit pomocí AI a připojit asistenta (např. Claude nebo ChatGPT) přes MCP server. Ten umí upravovat stránky, nasazovat z Gitu, mazat cache nebo vytvářet a obnovovat zálohy. Přístup lze omezit na jeden web nebo jen pro čtení." }
         ],
         domains: [
           { q: 'Na jaké koncovky sleva platí?', a: 'Sleva 50 % platí pro domény .EU, .ONLINE, .STORE, .TECH, .SITE, .WEBSITE, .SPACE a .FUN.' },
@@ -190,20 +165,15 @@ export const translations = {
           { q: 'Jaké technologie jsou podporovány?', a: 'Libovolná linuxová distribuce, databáze, Docker a další – dle Vaší konfigurace.' },
           { q: 'Je výkon garantovaný?', a: 'Parametry si volíte sami. Infrastruktura je postavená na OpenNebula s SSD úložištěm.' }
         ],
-        website: [
-          { q: 'Musím umět programovat?', a: 'Ne, stačí vybrat šablonu a upravit obsah v editoru. Publikace je na pár kliknutí.' },
-          { q: 'Hodí se pro malé firmy?', a: 'Ano, je to rychlé a cenově dostupné řešení pro prezentaci služeb i kontaktů.' },
-          { q: 'Mohu později přejít na hosting?', a: 'Ano, až budete potřebovat větší flexibilitu, lze zvolit NoLimit a vlastní CMS.' }
-        ],
         disk: [
           { q: 'Na co je Disk vhodný?', a: 'Na zálohy, archivaci a sdílení dat mimo vlastní infrastrukturu s různými protokoly přístupu.' },
           { q: 'Je přenos dat zabezpečený?', a: 'Ano, využívají se zabezpečené protokoly a přístupy dle zvoleného způsobu připojení.' },
           { q: 'Jak vyberu kapacitu?', a: 'Začněte menším tarifem a dle potřeby jej navyšujte. Sleva sníží počáteční náklady.' }
         ],
         mailhosting: [
-          { q: 'Podporujete vlastní doménu?', a: 'Ano, e‑maily běží na Vaší doméně, což působí profesionálně a důvěryhodně.' },
-          { q: 'Je k dispozici antispam?', a: 'Ano, součástí je antispamová a antivirová ochrana a moderní webmail.' },
-          { q: 'Kolik schránek mohu mít?', a: 'Počet schránek lze snadno rozšiřovat podle potřeb týmu nebo firmy.' }
+          { q: "Na který tarif sleva platí?", a: "Pouze na Mailhosting AI² Individual. Na tarif Business se sleva 30 % nevztahuje." },
+          { q: "Kolik schránek mohu mít?", a: "Neomezeně – schránky, aliasy i uživatelé jsou bez poplatku za uživatele (v rámci fair use)." },
+          { q: "Je k dispozici antispam a zálohy?", a: "Ano, ochrana WEDOS.mx proti spamu a virům je v ceně, zálohy se dělají denně a uchovávají se 90 dní." }
         ],
         blackFriday: [
           { q: 'Do kdy Black Friday akce platí?', a: 'Akce platí od 23. 11. do 6. 12. 2026 včetně. Některé kupóny mají omezený počet použití, proto doporučujeme objednat včas.' },
@@ -222,7 +192,7 @@ export const translations = {
     title: 'Current Discount Coupons for Vedos.cz',
     subtitle: 'Use current discount coupons and save on web hosting, domains, and other services.',
     cta: 'Go to Vedos.cz',
-    homeTitle: 'Vedos Discount Coupons 2026 - Up to 70% off Webhosting, VPS ON, VPS SSD and Domains',
+    homeTitle: "Vedos Discount Coupons 2026 - Hosting AI² 30% off, Domains 50% off, VPS ON and VPS SSD",
     skipToContent: 'Skip to main content',
     privacyPolicy: 'Privacy Policy',
     discountCode: 'Discount code',
@@ -271,16 +241,13 @@ export const translations = {
       notFoundText: 'Try selecting one of the posts in the blog.'
     },
     coupons: {
-      webhostingNoLimit: 'Webhosting NoLimit and Extra 70% discount',
-      webhostingLowCost: 'Webhosting LowCost, NoLimit and Extra 60% discount',
+      hostingAi: "Hosting AI² (LowCost, NoLimit, Extra) 30% discount",
       domains: '50% discount on domains (.EU, .ONLINE, .STORE, .TECH, .SITE, .WEBSITE, .SPACE, .FUN)',
       vpsOn: 'VPS ON 33% discount',
       vpsSsd: 'VPS SSD 25% discount',
-      wordpressHosting: 'WordPress hosting (WP LowCost + WP NoLimit) 50% discount',
-      website: 'VEDOS WebSite 50% discount',
       // cd: 'VEDOS CD 25% discount',
       disk: 'VEDOS Disk 25% discount',
-      mailhosting: 'Mailhosting 50% discount',
+      mailhosting: "Mailhosting AI² Individual 30% discount",
       blackFriday: 'Black Friday: Webhosting NoLimit 80% discount (coupon BF26)',
       renewal: 'RENEWAL Discount',
       renewalInfo: {
@@ -291,15 +258,10 @@ export const translations = {
       allCodes: 'Available Discount Codes'
     },
     services: {
-      webhostingNoLimit: {
-        title: 'Webhosting NoLimit',
-        content: 'The most popular and best-selling web hosting in the Czech Republic, ideal for WordPress, e-shops, and demanding projects. Unlimited space, stable performance, and 24/7 support.',
-        cta: 'Order with 70% discount'
-      },
-      webhostingLowCost: {
-        title: 'Webhosting LowCost and NoLimit',
-        content: '60% discount on Webhosting LowCost and NoLimit - perfect solution for small and large projects.',
-        cta: 'Order with 60% discount'
+      hostingAi: {
+        title: "Hosting AI²",
+        content: "The new generation of VEDOS hosting that replaced Webhosting, WordPress hosting and WEDOS Website. LowCost AI², NoLimit AI² and Extra AI² plans with WEDOS.protection, CDN included, backups, email on your own domain and AI website building. Now 30% off.",
+        cta: "Order Hosting AI² with 30% discount"
       },
       domains: {
         title: 'Domains',
@@ -316,16 +278,6 @@ export const translations = {
         content: 'Powerful virtual servers with dedicated performance and SSD disks. Guaranteed performance and availability for your projects.',
         cta: 'Get VPS SSD with 25% discount'
       },
-      wordpressHosting: {
-        title: 'WordPress hosting',
-        content: 'Special 50% discount on WP LowCost and WP NoLimit WordPress hosting. Great for fast, secure, and reliable WordPress websites.',
-        cta: 'Get WordPress hosting with 50% discount'
-      },
-      website: {
-        title: 'VEDOS WebSite',
-        content: 'Create your own website easily and quickly. Now with 50% discount on VEDOS WebSite service.',
-        cta: 'Create website with 50% discount'
-      },
       // cd: {
       //   title: 'VEDOS CD',
       //   content: 'Cloud storage for your data. Get 25% discount on VEDOS CD services.',
@@ -337,9 +289,9 @@ export const translations = {
         cta: 'Get with 25% discount'
       },
       mailhosting: {
-        title: 'Mailhosting',
-        content: 'Modern email on your own domain with Czech support. Stable and secure service with data stored exclusively in Czech Republic datacenter.',
-        cta: 'Get mailhosting with 50% discount'
+        title: "Mailhosting AI² Individual",
+        content: "Next-generation business email on your own domain: unlimited mailboxes with no per-user fee, 90 days of backups, WEDOS.mx protection and an MCP connector for Claude or ChatGPT. 30% off (not valid for the Business plan).",
+        cta: "Get mailhosting with 30% discount"
       },
       blackFriday: {
         title: 'Black Friday 2026',
@@ -374,28 +326,21 @@ export const translations = {
       above: 'above',
       faqTitle: 'Frequently Asked Questions',
       long: {
-        webhostingNoLimit: 'Webhosting NoLimit is a balanced choice for projects that need stable performance, unlimited space and great value. It easily handles WordPress, WooCommerce and most popular CMS platforms.\n\nWith recurring promotions, it belongs to the most cost‑effective options on the market. Migration is straightforward and most sites can be launched within minutes.',
-        webhostingLowCost: 'LowCost and NoLimit cover the needs of most websites. LowCost is perfect for personal sites, blogs and small business pages. If you expect growth, consider NoLimit with stronger database and PHP parameters.\n\nDiscount codes usually reduce the setup fee and the first billing period so you save right from the start.',
+        hostingAi: "Hosting AI² is the new generation of VEDOS web hosting. Since 14 December 2026 it replaces the original Webhosting (LowCost, NoLimit, Extra), WordPress hosting (WP LowCost, WP NoLimit) and WEDOS Website – everything is now one product. Choose from three plans: LowCost AI² for smaller sites, NoLimit AI² with unlimited space, Git deploy, staging and automatic site migration, and Extra AI² with Node.js and the highest PHP performance.\n\nEvery plan includes WEDOS.protection NoLimit (DDoS, WAF, bot protection), CDN with no transfer limit, automatic HTTPS certificates, regular backups and email on your own domain. WordPress installs in one click including LiteSpeed Cache. From NoLimit AI² up you can build and edit your site with AI and connect the hosting to assistants such as ChatGPT or Claude via an MCP server.\n\nThe discount code saves 30% on LowCost AI², NoLimit AI² and Extra AI². It does not apply to WMS AI² multihosting.",
         vpsOn: 'VPS ON gives you full control – choose CPU, RAM and SSD storage on reliable OpenNebula infrastructure. It suits apps that require root access, isolation and the ability to scale.\n\nThe discount helps you validate production‑like environments at a lower cost and scale later.',
         vpsSsd: 'VPS SSD offers a balanced price-performance ratio with guaranteed parameters within modules. It is ideal for projects requiring a stable and predictable environment. Thanks to SSD disks, operations are very fast.\n\nThe discount applies to service setup and allows you to start with a professional virtual server at minimal cost.',
-        wordpressHosting: 'WP LowCost and WP NoLimit WordPress hosting are built specifically for WordPress performance and simplicity. With a 50% discount, you can launch blogs, business sites, and WooCommerce projects at low cost.\n\nThe environment is optimized for modern WordPress, with stable performance and easy administration.',
         domains: 'Domain registration is the first step to your own website. With our discount, you can get popular extensions like .EU, .ONLINE or .STORE at a fraction of the regular price. The promotional price applies to the first year of registration.\n\nIn addition, you get basic DNS management with every domain and the possibility of easy connection with other Vedos services.',
-        website: 'VEDOS WebSite lets you build a website without coding. Pick a template, edit content and publish. It is ideal for freelancers and small businesses who want to get online quickly.\n\nThe promo makes professional‑looking websites very affordable compared to custom development.',
         disk: 'VEDOS Disk is secure remote storage for backups and archives. Access via FTP, rsync, SMB, SVN or Git integrates easily with your workflows. Suitable for companies and individuals who need reliable space outside their own infrastructure.\n\nThe coupon reduces the total cost of long‑term data retention.',
-        mailhosting: 'Mailhosting on your own domain improves your professional image. You get modern webmail, anti‑virus and anti‑spam protection, with data stored in the Czech Republic. It is easy to add mailboxes and configure aliases.\n\nWith the discount, you can set up company email quickly and affordably.',
+        mailhosting: "Mailhosting AI² is the new generation of business email on your own domain. The Individual plan includes 5 GB per domain (expandable up to 505 GB), unlimited mailboxes, aliases and users with no per-user fee, and up to 500 sent emails per day.\n\nIt comes with WEDOS.mx anti-spam and anti-virus protection, daily backups kept for 90 days, ActiveSync, calendars and contacts, two-factor authentication and post-quantum encryption. Through the MCP connector you can search and summarise mail or draft replies with assistants such as Claude or ChatGPT. Migrating from Gmail or any IMAP server is easy.\n\nThe discount code gives 30% off the Individual plan. It does not apply to the Business plan.",
         blackFriday: 'Black Friday is the best time of the year to launch a new website or move an existing one. NoLimit web hosting – the best-selling hosting in the Czech Republic with unlimited space and 24/7 support – is 80% off for the first year. NoLimit WP for WordPress is 60% off, Webhosting Extra 60%, Extra WP 40%, mail hosting, VPS ON, VPS SSD and Disk 30%, and dedicated servers 10%.\n\nOn the Black Friday page the BF26 coupon is applied to your order automatically. Domains are discounted too: .online, .store and .tech for CZK 10 for the first year (coupons BF26NLN, BF26STR, BF26TCH) and .eu 40% off (coupon BF26EU). Discounts apply to new services and only to the first billing period.',
         renewal: 'Renewal discounts reduce costs while keeping your current service parameters. Great for long‑running projects that benefit from stability and uninterrupted operation. Watch the newsletter – it often includes generous renewal codes.'
       },
       faqs: {
-        webhostingNoLimit: [
-          { q: 'Who is NoLimit for?', a: 'For business sites, blogs, magazines and small e‑shops on WordPress, with ample performance and unlimited space.' },
-          { q: 'Can I upgrade from LowCost?', a: 'Yes, you can upgrade anytime without service downtime.' },
-          { q: 'Is HTTPS and backup available?', a: 'Yes, Let’s Encrypt/SSL and regular backups are available per service policy.' }
-        ],
-        webhostingLowCost: [
-          { q: 'Is LowCost enough for a small site?', a: 'Yes, it suits personal and small business sites. You can upgrade to NoLimit later.' },
-          { q: 'How do I apply the coupon?', a: 'Enter the code in the checkout and confirm; the price updates immediately.' },
-          { q: 'Is migration difficult?', a: 'Most CMS platforms have simple migration steps. Support can help if needed.' }
+        hostingAi: [
+          { q: "What happened to Webhosting and WordPress hosting?", a: "VEDOS stopped selling them on 14 December 2026. They were replaced by Hosting AI², which combines classic web hosting, WordPress hosting and no-code website building in one product. Old coupons for these services are no longer valid." },
+          { q: "Which plans does the 30% discount cover?", a: "LowCost AI², NoLimit AI² and Extra AI². It does not apply to WMS AI² multihosting." },
+          { q: "Can I run WordPress on Hosting AI²?", a: "Yes. WordPress installs in one click including LiteSpeed Cache. From NoLimit AI² up you also get automatic migration of an existing site, Git deploy and staging." },
+          { q: "What can the AI and MCP server do?", a: "From NoLimit AI² up you can create or edit your site with AI and connect an assistant (e.g. Claude or ChatGPT) via the MCP server. It can edit pages, deploy from Git, clear cache or create and restore backups. Access can be limited to one site or read-only." }
         ],
         domains: [
           { q: 'Which extensions is the discount for?', a: 'The 50% discount applies to .EU, .ONLINE, .STORE, .TECH, .SITE, .WEBSITE, .SPACE, and .FUN domains.' },
@@ -407,20 +352,15 @@ export const translations = {
           { q: 'What technologies can I run?', a: 'Any Linux distro, databases, Docker and more – according to your setup.' },
           { q: 'Is performance guaranteed?', a: 'You select the parameters. The platform runs on OpenNebula with SSD storage.' }
         ],
-        website: [
-          { q: 'Do I need to code?', a: 'No, choose a template and edit content in an editor. Publish in minutes.' },
-          { q: 'Is it good for small businesses?', a: 'Yes, a quick and budget‑friendly way to present your services and contacts.' },
-          { q: 'Can I switch to hosting later?', a: 'Yes, move to NoLimit and your own CMS when you need more flexibility.' }
-        ],
         disk: [
           { q: 'What is Disk good for?', a: 'Backups, archiving and sharing data outside your infrastructure with multiple access protocols.' },
           { q: 'Is data transfer secure?', a: 'Yes, secure protocols and access methods are available depending on configuration.' },
           { q: 'How to choose capacity?', a: 'Start smaller and scale as needed. The discount lowers initial costs.' }
         ],
         mailhosting: [
-          { q: 'Do you support my own domain?', a: 'Yes, email runs on your domain for a professional, trustworthy presence.' },
-          { q: 'Is anti‑spam included?', a: 'Yes, anti‑spam and anti‑virus protection with modern webmail are included.' },
-          { q: 'How many mailboxes can I have?', a: 'You can easily add more mailboxes as your team grows.' }
+          { q: "Which plan does the discount apply to?", a: "Only to Mailhosting AI² Individual. The 30% discount does not apply to the Business plan." },
+          { q: "How many mailboxes can I have?", a: "Unlimited – mailboxes, aliases and users have no per-user fee (fair use applies)." },
+          { q: "Are anti-spam and backups included?", a: "Yes, WEDOS.mx anti-spam and anti-virus protection is included, and backups run daily and are kept for 90 days." }
         ],
         blackFriday: [
           { q: 'How long does the Black Friday sale last?', a: 'The sale runs from 23 November to 6 December 2026. Some coupons have a limited number of uses, so order early.' },
@@ -439,7 +379,7 @@ export const translations = {
     title: 'Aktualne kupony rabatowe na Vedos.cz',
     subtitle: 'Skorzystaj z aktualnych kuponów rabatowych i zaoszczędź na hostingu, domenach i innych usługach.',
     cta: 'Przejdź do Vedos.cz',
-    homeTitle: 'Kupony rabatowe Vedos 2026 - Do 70% zniżki na Webhosting, VPS ON, VPS SSD i Domeny',
+    homeTitle: "Kupony rabatowe Vedos 2026 - Hosting AI² -30%, Domeny -50%, VPS ON i VPS SSD",
     skipToContent: 'Przejdź do treści',
     privacyPolicy: 'Polityka prywatności',
     discountCode: 'Kod rabatowy',
@@ -488,16 +428,13 @@ export const translations = {
       notFoundText: 'Wybierz jeden z artykułów na blogu.'
     },
     coupons: {
-      webhostingNoLimit: 'Webhosting NoLimit i dodatkowy rabat 70%',
-      webhostingLowCost: 'Webhosting LowCost, NoLimit i dodatkowy rabat 60%',
+      hostingAi: "Hosting AI² (LowCost, NoLimit, Extra) rabat 30%",
       domains: '50% rabatu na domeny (.EU, .ONLINE, .STORE, .TECH, .SITE, .WEBSITE, .SPACE, .FUN)',
       vpsOn: 'VPS ON rabat 33%',
       vpsSsd: 'VPS SSD rabat 25%',
-      wordpressHosting: 'WordPress hosting (WP LowCost + WP NoLimit) rabat 50%',
-      website: 'VEDOS WebSite rabat 50%',
       // cd: 'VEDOS CD rabat 25%',
       disk: 'VEDOS Disk rabat 25%',
-      mailhosting: 'Mailhosting rabat 50%',
+      mailhosting: "Mailhosting AI² Individual rabat 30%",
       blackFriday: 'Black Friday: Webhosting NoLimit rabat 80% (kupon BF26)',
       renewal: 'Rabat na PRZEDŁUŻENIE',
       renewalInfo: {
@@ -508,15 +445,10 @@ export const translations = {
       allCodes: 'Dostępne Kody Rabatowe'
     },
     services: {
-      webhostingNoLimit: {
-        title: 'Webhosting NoLimit',
-        content: 'Najpopularniejszy i najlepiej sprzedający się hosting w Czechach, idealny dla WordPress, e-sklepów i wymagających projektów. Nieograniczona przestrzeń, stabilna wydajność i wsparcie 24/7.',
-        cta: 'Zamów z 70% rabatem'
-      },
-      webhostingLowCost: {
-        title: 'Webhosting LowCost i NoLimit',
-        content: '60% zniżki na Webhosting LowCost i NoLimit - idealne rozwiązanie dla małych i dużych projektów.',
-        cta: 'Zamów z 60% rabatem'
+      hostingAi: {
+        title: "Hosting AI²",
+        content: "Nowa generacja hostingu VEDOS, która zastąpiła Webhosting, hosting WordPress i WEDOS Website. Plany LowCost AI², NoLimit AI² i Extra AI² z ochroną WEDOS.protection, CDN w cenie, kopiami zapasowymi, pocztą we własnej domenie i tworzeniem strony z pomocą AI. Teraz 30% taniej.",
+        cta: "Zamów Hosting AI² z 30% rabatem"
       },
       domains: {
         title: 'Domeny',
@@ -533,16 +465,6 @@ export const translations = {
         content: 'Wydajne serwery wirtualne z dedykowaną wydajnością i dyskami SSD. Gwarantowana wydajność i dostępność dla Twoich projektów.',
         cta: 'Uzyskaj VPS SSD z 25% rabatem'
       },
-      wordpressHosting: {
-        title: 'WordPress hosting',
-        content: 'Specjalna zniżka 50% na WordPress hosting WP LowCost i WP NoLimit. Idealny wybór dla szybkich i bezpiecznych stron WordPress.',
-        cta: 'Uzyskaj WordPress hosting z 50% rabatem'
-      },
-      website: {
-        title: 'VEDOS WebSite',
-        content: 'Stwórz własną stronę internetową łatwo i szybko. Teraz 50% zniżki na usługę VEDOS WebSite.',
-        cta: 'Stwórz stronę z 50% rabatem'
-      },
       // cd: {
       //   title: 'VEDOS CD',
       //   content: 'Przechowywanie w chmurze dla Twoich danych. Skorzystaj z 25% zniżki na usługi VEDOS CD.',
@@ -554,9 +476,9 @@ export const translations = {
         cta: 'Uzyskaj z 25% rabatem'
       },
       mailhosting: {
-        title: 'Mailhosting',
-        content: 'Nowoczesny e-mail na własnej domenie z czeskim wsparciem. Stabilna i bezpieczna usługa z danymi przechowywanymi wyłącznie w centrum danych w Czechach.',
-        cta: 'Uzyskaj mailhosting z 50% rabatem'
+        title: "Mailhosting AI² Individual",
+        content: "Poczta firmowa nowej generacji we własnej domenie: nielimitowana liczba skrzynek bez opłaty za użytkownika, 90 dni kopii zapasowych, ochrona WEDOS.mx i konektor MCP dla Claude lub ChatGPT. Rabat 30% (nie dotyczy planu Business).",
+        cta: "Uzyskaj mailhosting z 30% rabatem"
       },
       blackFriday: {
         title: 'Black Friday 2026',
@@ -591,27 +513,20 @@ export const translations = {
       above: 'powyżej',
       faqTitle: 'Najczęściej zadawane pytania',
       long: {
-        webhostingNoLimit: 'Webhosting NoLimit to stabilne i opłacalne rozwiązanie dla WordPressa, WooCommerce i popularnych CMS‑ów. Oferuje nielimitowaną przestrzeń i dobrą wydajność w rozsądnej cenie.\n\nDzięki promocjom jest to jedna z najkorzystniejszych ofert. Migracja strony zwykle zajmuje kilka minut.',
-        webhostingLowCost: 'LowCost i NoLimit pokrywają potrzeby większości stron. LowCost jest świetny na start dla blogów i małych firm. Przy wzroście ruchu warto rozważyć NoLimit z lepszymi parametrami.\n\nKody rabatowe obniżają koszt uruchomienia oraz pierwszego okresu rozliczeniowego.',
+        hostingAi: "Hosting AI² to nowa generacja hostingu VEDOS. Od 14 grudnia 2026 zastępuje dotychczasowy Webhosting (LowCost, NoLimit, Extra), hosting WordPress (WP LowCost, WP NoLimit) i usługę WEDOS Website – wszystko w jednym produkcie. Do wyboru są trzy plany: LowCost AI² dla mniejszych stron, NoLimit AI² z nielimitowaną przestrzenią, Git deploy, stagingiem i automatyczną migracją oraz Extra AI² z Node.js i najwyższą wydajnością PHP.\n\nKażdy plan zawiera WEDOS.protection NoLimit (DDoS, WAF, ochrona przed botami), CDN bez limitu transferu, automatyczne certyfikaty HTTPS, regularne kopie zapasowe i pocztę we własnej domenie. WordPressa zainstalujesz jednym kliknięciem razem z LiteSpeed Cache. Od planu NoLimit AI² możesz tworzyć i edytować stronę z pomocą AI oraz połączyć hosting z asystentami takimi jak ChatGPT lub Claude przez serwer MCP.\n\nKod rabatowy obniża cenę planów LowCost AI², NoLimit AI² i Extra AI² o 30%. Nie dotyczy multihostingu WMS AI².",
         vpsOn: 'VPS ON daje pełną kontrolę – CPU, RAM i dysk SSD w oparciu o OpenNebula. Idealny dla aplikacji wymagających dostępu root, izolacji i skalowania.\n\nZniżka pozwala taniej przetestować środowisko produkcyjne.',
         vpsSsd: 'VPS SSD oferuje zrównoważony stosunek ceny do wydajności z gwarantowanymi parametrami w ramach modułów. Idealny dla projektów wymagających stabilnego i przewidywalnego środowiska. Dzięki dyskom SSD operacje są bardzo szybkie.\n\nZniżka dotyczy konfiguracji usługi i pozwala rozpocząć pracę z profesjonalnym serwerem wirtualnym przy minimalnych kosztach.',
-        wordpressHosting: 'WordPress hosting WP LowCost i WP NoLimit jest przygotowany specjalnie pod wydajność WordPressa. Dzięki zniżce 50% możesz tanio uruchomić blog, stronę firmową lub sklep WooCommerce.\n\nŚrodowisko jest zoptymalizowane pod nowoczesnego WordPressa i zapewnia prostą administrację.',
-        website: 'VEDOS WebSite umożliwia stworzenie strony bez programowania. Wybierz szablon, edytuj treść i opublikuj. Rozwiązanie idealne dla jednoosobowych firm i małych biznesów.\n\nPromocja znacząco obniża koszt profesjonalnie wyglądającej witryny.',
         disk: 'VEDOS Disk to bezpieczna pamięć masowa na kopie zapasowe i archiwum. Dostęp przez FTP, rsync, SMB, SVN, Git ułatwia integrację z procesami.\n\nKupon obniża koszt długoterminowej retencji danych.',
-        mailhosting: 'Mailhosting na własnej domenie wzmacnia wizerunek firmy. Nowoczesny webmail i ochrona antyspamowa/antywirusowa, dane w centrum danych w Czechach.\n\nDzięki zniżce szybko i tanio uruchomisz pocztę firmową.',
+        mailhosting: "Mailhosting AI² to nowa generacja poczty firmowej we własnej domenie. Plan Individual obejmuje 5 GB na domenę (do 505 GB), nielimitowaną liczbę skrzynek, aliasów i użytkowników bez opłaty za użytkownika oraz do 500 wysłanych e-maili dziennie.\n\nW cenie jest ochrona antyspamowa i antywirusowa WEDOS.mx, codzienne kopie zapasowe przechowywane 90 dni, ActiveSync, kalendarze i kontakty, uwierzytelnianie dwuskładnikowe i szyfrowanie postkwantowe. Przez konektor MCP możesz przeszukiwać i streszczać pocztę lub przygotowywać odpowiedzi z pomocą asystentów takich jak Claude czy ChatGPT.\n\nKod rabatowy daje 30% zniżki na plan Individual. Nie dotyczy planu Business.",
         blackFriday: 'Black Friday to najlepszy moment w roku, aby uruchomić nową stronę lub przenieść obecną. Webhosting NoLimit – najlepiej sprzedający się hosting w Czechach z nielimitowaną przestrzenią i wsparciem 24/7 – kupisz 80% taniej na pierwszy rok. NoLimit WP dla WordPressa jest tańszy o 60%, Webhosting Extra o 60%, Extra WP o 40%, mailhosting, VPS ON, VPS SSD i Disk o 30%, a serwery dedykowane o 10%.\n\nNa stronie Black Friday kupon BF26 zostanie dodany do zamówienia automatycznie. Taniej są też domeny: .online, .store i .tech za 10 CZK na pierwszy rok (kupony BF26NLN, BF26STR, BF26TCH) oraz .eu z rabatem 40% (kupon BF26EU). Rabaty dotyczą nowych usług i tylko pierwszego okresu rozliczeniowego.',
         renewal: 'Zniżka na przedłużenie obniża koszty przy zachowaniu bieżących parametrów usług. Dobre dla projektów długoterminowych. Warto śledzić newsletter z kodami.'
       },
       faqs: {
-        webhostingNoLimit: [
-          { q: 'Dla kogo jest NoLimit?', a: 'Dla firmowych stron, blogów, magazynów i małych sklepów na WordPressie.' },
-          { q: 'Czy mogę przejść z LowCost?', a: 'Tak, aktualizacja jest możliwa w dowolnym momencie bez przestoju.' },
-          { q: 'Czy jest HTTPS i kopie zapasowe?', a: 'Tak, Let’s Encrypt/SSL i regularne backupy zgodnie z polityką usługi.' }
-        ],
-        webhostingLowCost: [
-          { q: 'Czy LowCost wystarczy na małą stronę?', a: 'Tak, a w razie potrzeby można przejść na NoLimit.' },
-          { q: 'Jak użyć kodu rabatowego?', a: 'Wpisz kod w koszyku i potwierdź – cena zaktualizuje się od razu.' },
-          { q: 'Czy migracja jest trudna?', a: 'Większość CMS‑ów ma prostą procedurę. W razie potrzeby pomoże wsparcie.' }
+        hostingAi: [
+          { q: "Co się stało z Webhostingiem i hostingiem WordPress?", a: "VEDOS zakończył ich sprzedaż 14 grudnia 2026. Zastąpił je Hosting AI², który łączy klasyczny hosting, hosting WordPress i tworzenie strony bez programowania. Stare kupony na te usługi są już nieważne." },
+          { q: "Których planów dotyczy rabat 30%?", a: "Planów LowCost AI², NoLimit AI² i Extra AI². Nie dotyczy multihostingu WMS AI²." },
+          { q: "Czy na Hosting AI² mogę uruchomić WordPressa?", a: "Tak. WordPress instaluje się jednym kliknięciem razem z LiteSpeed Cache. Od planu NoLimit AI² dostępna jest też automatyczna migracja strony, Git deploy i staging." },
+          { q: "Co potrafi AI i serwer MCP?", a: "Od planu NoLimit AI² możesz stworzyć lub edytować stronę z pomocą AI i podłączyć asystenta (np. Claude lub ChatGPT) przez serwer MCP. Potrafi on edytować strony, wdrażać z Gita, czyścić cache oraz tworzyć i przywracać kopie zapasowe." }
         ],
         domains: [
           { q: 'Na jakie rozszerzenia obowiązuje zniżka?', a: 'Zniżka 50% dotyczy domen .EU, .ONLINE, .STORE, .TECH, .SITE, .WEBSITE, .SPACE i .FUN.' },
@@ -623,20 +538,15 @@ export const translations = {
           { q: 'Jakie technologie są wspierane?', a: 'Dowolne dystrybucje Linuksa, bazy danych, Docker i inne.' },
           { q: 'Czy wydajność jest gwarantowana?', a: 'Parametry wybierasz sam. Platforma działa na OpenNebula z dyskami SSD.' }
         ],
-        website: [
-          { q: 'Czy muszę programować?', a: 'Nie, wybierz szablon i edytuj treść w edytorze. Publikacja w kilka minut.' },
-          { q: 'Czy nadaje się dla małych firm?', a: 'Tak, szybkie i budżetowe rozwiązanie do prezentacji usług.' },
-          { q: 'Czy mogę później przejść na hosting?', a: 'Tak, przy większych wymaganiach wybierz NoLimit i własny CMS.' }
-        ],
         disk: [
           { q: 'Do czego służy Disk?', a: 'Kopie zapasowe, archiwizacja i udostępnianie danych z różnymi protokołami dostępu.' },
           { q: 'Czy transfer jest bezpieczny?', a: 'Tak, dostępne są bezpieczne protokoły i metody dostępu.' },
           { q: 'Jak dobrać pojemność?', a: 'Zacznij od mniejszego planu i zwiększaj w razie potrzeby.' }
         ],
         mailhosting: [
-          { q: 'Czy obsługujecie własną domenę?', a: 'Tak, poczta działa na Twojej domenie – profesjonalnie i wiarygodnie.' },
-          { q: 'Czy jest antyspam?', a: 'Tak, dostępna jest ochrona antyspamowa i antywirusowa oraz nowoczesny webmail.' },
-          { q: 'Ile skrzynek mogę mieć?', a: 'Liczbę skrzynek można łatwo zwiększać wraz z rozwojem zespołu.' }
+          { q: "Którego planu dotyczy rabat?", a: "Tylko planu Mailhosting AI² Individual. Rabat 30% nie dotyczy planu Business." },
+          { q: "Ile skrzynek mogę mieć?", a: "Bez limitu – skrzynki, aliasy i użytkownicy są bez opłaty za użytkownika (w ramach fair use)." },
+          { q: "Czy jest antyspam i kopie zapasowe?", a: "Tak, ochrona WEDOS.mx jest w cenie, a kopie zapasowe wykonywane są codziennie i przechowywane 90 dni." }
         ],
         blackFriday: [
           { q: 'Do kiedy trwa promocja Black Friday?', a: 'Promocja trwa od 23.11 do 6.12.2026. Niektóre kupony mają ograniczoną liczbę użyć, dlatego warto zamówić wcześniej.' },
@@ -655,7 +565,7 @@ export const translations = {
     title: 'Aktuálne zľavové kupóny na Vedos.cz',
     subtitle: 'Využite aktuálne zľavové kupóny a ušetrite na webhostingu, doménach a ďalších službách.',
     cta: 'Prejsť na Vedos.cz',
-    homeTitle: 'Vedos Zľavové Kupóny 2026 - Až 70% Zľava na Webhosting, VPS ON, VPS SSD a Domény',
+    homeTitle: "Vedos Zľavové Kupóny 2026 - Hosting AI² −30 %, Domény −50 %, VPS ON a VPS SSD",
     skipToContent: 'Preskočiť na obsah',
     privacyPolicy: 'Ochrana osobných údajov',
     discountCode: 'Zľavový kód',
@@ -704,16 +614,13 @@ export const translations = {
       notFoundText: 'Vyberte si niektorý z článkov na blogu.'
     },
     coupons: {
-      webhostingNoLimit: 'Webhosting NoLimit a Extra zľava 70 %',
-      webhostingLowCost: 'Webhosting LowCost, NoLimit a Extra zľava 60 %',
+      hostingAi: "Hosting AI² (LowCost, NoLimit, Extra) zľava 30 %",
       domains: '50% zľava na domény (.EU, .ONLINE, .STORE, .TECH, .SITE, .WEBSITE, .SPACE, .FUN)',
       vpsOn: 'VPS ON zľava 33 %',
       vpsSsd: 'VPS SSD zľava 25 %',
-      wordpressHosting: 'WordPress hosting (WP LowCost + WP NoLimit) zľava 50 %',
-      website: 'VEDOS WebSite zľava 50 %',
       // cd: 'VEDOS CD zľava 25 %',
       disk: 'VEDOS Disk zľava 25 %',
-      mailhosting: 'Mailhosting zľava 50 %',
+      mailhosting: "Mailhosting AI² Individual zľava 30 %",
       blackFriday: 'Black Friday: Webhosting NoLimit zľava 80 % (kupón BF26)',
       renewal: 'Zľava na PREDĹŽENIE',
       renewalInfo: {
@@ -724,15 +631,10 @@ export const translations = {
       allCodes: 'Dostupné Zľavové Kódy'
     },
     services: {
-      webhostingNoLimit: {
-        title: 'Webhosting NoLimit',
-        content: 'Najpopulárnejší a najpredávanejší webhosting v Českej republike, ideálny pre WordPress, e-shopy a náročné projekty. Neobmedzený priestor, stabilný výkon a nonstop podpora.',
-        cta: 'Objednať so zľavou 70%'
-      },
-      webhostingLowCost: {
-        title: 'Webhosting LowCost a NoLimit',
-        content: '60% zľava na Webhosting LowCost a NoLimit - ideálne riešenie pre menšie aj väčšie projekty.',
-        cta: 'Objednať so zľavou 60%'
+      hostingAi: {
+        title: "Hosting AI²",
+        content: "Nová generácia hostingu od VEDOS, ktorá nahradila Webhosting, WordPress hosting aj WEDOS Website. Tarify LowCost AI², NoLimit AI² a Extra AI² s ochranou WEDOS.protection, CDN v cene, zálohami, e-mailom na vlastnej doméne a tvorbou webu pomocou AI. Teraz so zľavou 30 %.",
+        cta: "Objednať Hosting AI² so zľavou 30 %"
       },
       domains: {
         title: 'Domény',
@@ -749,16 +651,6 @@ export const translations = {
         content: 'Výkonné virtuálne servery s vyhradeným výkonom a SSD diskami. Garantovaný výkon a dostupnosť pre vaše projekty.',
         cta: 'Získať VPS SSD so zľavou 25%'
       },
-      wordpressHosting: {
-        title: 'WordPress hosting',
-        content: 'Špeciálna 50% zľava na WordPress hosting WP LowCost a WP NoLimit. Ideálne riešenie pre rýchle a bezpečné WordPress weby.',
-        cta: 'Získať WordPress hosting so zľavou 50%'
-      },
-      website: {
-        title: 'VEDOS WebSite',
-        content: 'Vytvorte si vlastnú webstránku jednoducho a rýchlo. Teraz s 50% zľavou na službu VEDOS WebSite.',
-        cta: 'Vytvoriť web so zľavou 50%'
-      },
       // cd: {
       //   title: 'VEDOS CD',
       //   content: 'Cloudové úložisko pre vaše dáta. Využite 25% zľavu na služby VEDOS CD.',
@@ -770,9 +662,9 @@ export const translations = {
         cta: 'Získať so zľavou 25%'
       },
       mailhosting: {
-        title: 'Mailhosting',
-        content: 'Moderný e-mail na vlastnej doméne s českou podporou. Stabilná a bezpečná služba s dátami uloženými výhradne v datacentre v ČR.',
-        cta: 'Získať mailhosting so zľavou 50%'
+        title: "Mailhosting AI² Individual",
+        content: "Firemný e-mail novej generácie na vlastnej doméne: neobmedzený počet schránok bez poplatku za používateľa, 90 dní záloh, ochrana WEDOS.mx a MCP konektor pre Claude či ChatGPT. Zľava 30 % (neplatí pre tarif Business).",
+        cta: "Získať mailhosting so zľavou 30 %"
       },
       blackFriday: {
         title: 'Black Friday 2026',
@@ -807,27 +699,20 @@ export const translations = {
       above: 'vyššie',
       faqTitle: 'Najčastejšie otázky',
       long: {
-        webhostingNoLimit: 'Webhosting NoLimit je vyvážená voľba pre WordPress, WooCommerce aj CMS s dôrazom na stabilitu a neobmedzený priestor.\n\nVďaka akciám patrí medzi cenovo najvýhodnejšie riešenia. Migrácia je jednoduchá a rýchla.',
-        webhostingLowCost: 'LowCost a NoLimit pokrývajú potreby väčšiny webov. LowCost je skvelý štart pre blogy a menšie firmy, pri raste sa oplatí prejsť na NoLimit s lepšími parametrami.\n\nZľavové kódy obvykle znižujú zriaďovací poplatok aj prvé obdobie.',
+        hostingAi: "Hosting AI² je nová generácia webhostingu od VEDOS. Od 14. 12. 2026 nahrádza pôvodný Webhosting (LowCost, NoLimit, Extra), WordPress hosting (WP LowCost, WP NoLimit) aj službu WEDOS Website – všetko je teraz v jednom produkte. Vyberať môžete z troch tarifov: LowCost AI² pre menšie weby (od 3,15 € mesačne bez DPH pri ročnej platbe), NoLimit AI² s neobmedzeným priestorom, Git deployom, stagingom a automatickou migráciou webu a Extra AI² s Node.js a najvyšším výkonom PHP.\n\nVo všetkých tarifoch je v cene ochrana WEDOS.protection NoLimit (DDoS, WAF, ochrana proti botom), CDN bez limitu prenosov, automatické HTTPS certifikáty, pravidelné zálohy a e-mail na vlastnej doméne. WordPress nainštalujete jedným kliknutím aj s LiteSpeed Cache. Od tarifu NoLimit AI² môžete web vytvárať a upravovať pomocou umelej inteligencie a prepojiť hosting s asistentmi ako ChatGPT alebo Claude cez MCP server.\n\nSo zľavovým kódom ušetríte 30 % na tarifoch LowCost AI², NoLimit AI² aj Extra AI². Zľava neplatí pre multihosting WMS AI².",
         vpsOn: 'VPS ON dáva plnú kontrolu – voľba CPU, RAM a SSD disku na OpenNebula infraštruktúre. Vhodné pre aplikácie vyžadujúce root prístup, izoláciu a škálovanie.\n\nZľava umožní lacnejší test produkčného prostredia.',
         vpsSsd: 'VPS SSD ponúka vyvážený pomer ceny a výkonu s garantovanými parametrami v rámci modulov. Je ideálny pre projekty, ktoré vyžadujú stabilné a predikovateľné prostredie. Vďaka SSD diskom sú operácie veľmi rýchle.\n\nZľava sa vzťahuje na zriadenie služby a umožňuje Vám začať s profesionálnym virtuálnym serverom za minimálne náklady.',
-        wordpressHosting: 'WordPress hosting WP LowCost a WP NoLimit je navrhnutý pre rýchly a stabilný chod WordPress webov. So zľavou 50 % môžete výhodne spustiť blog, firemný web aj WooCommerce projekt.\n\nProstredie je optimalizované pre moderný WordPress a jednoduchú správu.',
-        website: 'VEDOS WebSite umožní zostaviť web bez programovania. Vyberiete šablónu, upravíte obsah a publikujete. Ideálne pre živnostníkov a malé firmy.\n\nVďaka zľave získate profesionálny web za nízku cenu.',
         disk: 'VEDOS Disk je bezpečné vzdialené úložisko pre zálohy a archív. Prístup cez FTP, rsync, SMB, SVN či Git uľahčuje integráciu do procesov.\n\nKupón znižuje náklady na dlhodobé uloženie dát.',
-        mailhosting: 'Mailhosting na vlastnej doméne podporí profesionálny imidž. Moderný webmail, antispam/antivírus a dáta uložené v ČR. Jednoduché rozširovanie počtu schránok.\n\nSo zľavou vybavíte firemný e‑mail rýchlo a výhodne.',
+        mailhosting: "Mailhosting AI² je nová generácia firemného e-mailu na vlastnej doméne. Tarif Individual stojí 2,05 € mesačne bez DPH za doménu pri ročnej platbe a zahŕňa 5 GB priestoru (rozšíriteľné až na 505 GB), neobmedzený počet schránok, aliasov a používateľov bez poplatku za používateľa a odoslanie až 500 e-mailov denne.\n\nSúčasťou je antispamová a antivírusová ochrana WEDOS.mx, denné zálohy uchovávané 90 dní, ActiveSync, kalendáre a kontakty, dvojfázové overenie a postkvantové šifrovanie. Cez MCP konektor môžete poštu prehľadávať, zhrnúť alebo pripravovať odpovede s pomocou asistentov ako Claude či ChatGPT.\n\nZľavový kód dáva 30 % zľavu na tarif Individual. Na tarif Business sa zľava nevzťahuje.",
         blackFriday: 'Black Friday je najvýhodnejšia chvíľa v roku na spustenie nového webu alebo presun toho existujúceho. Webhosting NoLimit – najpredávanejší hosting v Česku s neobmedzeným priestorom a podporou 24/7 – získate so zľavou 80 % na prvý rok. NoLimit WP pre WordPress je zlacnený o 60 %, Webhosting Extra o 60 %, Extra WP o 40 %, mailhosting, VPS ON, VPS SSD a Disk o 30 % a dedikované servery o 10 %.\n\nNa stránke Black Friday sa kupón BF26 pri objednávke vloží automaticky. Zlacnené sú aj domény: .online, .store a .tech za 10 Kč na prvý rok (kupóny BF26NLN, BF26STR, BF26TCH) a .eu so zľavou 40 % (kupón BF26EU). Zľavy platia na nové služby a iba na prvé fakturačné obdobie.',
         renewal: 'Zľava na predĺženie znižuje náklady pri zachovaní parametrov. Vhodné pre dlhodobé projekty so zameraním na stabilitu. Sledujte newsletter pre výhodné kódy.'
       },
       faqs: {
-        webhostingNoLimit: [
-          { q: 'Pre koho je NoLimit?', a: 'Pre firemné weby, blogy, magazíny a menšie e‑shopy na WordPress.' },
-          { q: 'Je možný prechod z LowCost?', a: 'Áno, kedykoľvek bez odstávky služby.' },
-          { q: 'Je k dispozícii HTTPS a zálohy?', a: 'Áno, Let’s Encrypt/SSL a pravidelné zálohy podľa podmienok služby.' }
-        ],
-        webhostingLowCost: [
-          { q: 'Stačí LowCost pre menší web?', a: 'Áno, a pri raste môžete prejsť na NoLimit.' },
-          { q: 'Ako uplatním zľavu?', a: 'Zadajte kód v košíku a potvrďte – cena sa ihneď upraví.' },
-          { q: 'Je migrácia zložitá?', a: 'Väčšina CMS má jednoduchý postup. Podpora poradí, ak bude treba.' }
+        hostingAi: [
+          { q: "Čo sa stalo s Webhostingom a WordPress hostingom?", a: "Od 14. 12. 2026 ich VEDOS už nepredáva. Nahradil ich Hosting AI², ktorý v jednom produkte spája klasický webhosting, WordPress hosting aj tvorbu webu bez programovania. Pôvodné zľavové kupóny na tieto služby už neplatia." },
+          { q: "Na ktoré tarify platí zľava 30 %?", a: "Na tarify LowCost AI², NoLimit AI² a Extra AI². Nevzťahuje sa na multihosting WMS AI²." },
+          { q: "Môžem na Hosting AI² prevádzkovať WordPress?", a: "Áno. WordPress sa inštaluje jedným kliknutím aj s LiteSpeed Cache. Od tarifu NoLimit AI² je k dispozícii automatická migrácia existujúceho webu, Git deploy a staging." },
+          { q: "Čo dokáže AI a MCP server?", a: "Od tarifu NoLimit AI² môžete web vytvoriť alebo upraviť pomocou AI a pripojiť asistenta (napr. Claude alebo ChatGPT) cez MCP server. Ten dokáže upravovať stránky, nasadzovať z Gitu, mazať cache alebo vytvárať a obnovovať zálohy." }
         ],
         domains: [
           { q: 'Na ktoré koncovky zľava platí?', a: 'Zľava 50 % platí pre domény .EU, .ONLINE, .STORE, .TECH, .SITE, .WEBSITE, .SPACE a .FUN.' },
@@ -839,20 +724,15 @@ export const translations = {
           { q: 'Aké technológie môžem používať?', a: 'Ľubovoľné Linux distribúcie, databázy, Docker a ďalšie.' },
           { q: 'Je výkon garantovaný?', a: 'Parametre si volíte sami. Platforma beží na OpenNebula s SSD úložiskom.' }
         ],
-        website: [
-          { q: 'Musím vedieť programovať?', a: 'Nie, stačí šablóna a editor. Publikácia je otázkou minút.' },
-          { q: 'Hodí sa pre malé firmy?', a: 'Áno, rýchle a cenovo dostupné riešenie prezentácie služieb.' },
-          { q: 'Môžem neskôr prejsť na hosting?', a: 'Áno, pri väčších požiadavkách zvoľte NoLimit a vlastné CMS.' }
-        ],
         disk: [
           { q: 'Na čo je Disk vhodný?', a: 'Na zálohy, archiváciu a zdieľanie dát mimo vlastnej infraštruktúry.' },
           { q: 'Je prenos dát zabezpečený?', a: 'Áno, k dispozícii sú bezpečné protokoly a prístupy.' },
           { q: 'Ako zvoliť kapacitu?', a: 'Začnite menším plánom a podľa potreby ho navyšujte.' }
         ],
         mailhosting: [
-          { q: 'Podporujete vlastnú doménu?', a: 'Áno, e‑mail beží na Vašej doméne – profesionálne a dôveryhodne.' },
-          { q: 'Je zahrnutý antispam?', a: 'Áno, antispam a antivírus s moderným webmailom.' },
-          { q: 'Koľko schránok môžem mať?', a: 'Počet schránok možno jednoducho rozširovať.' }
+          { q: "Na ktorý tarif zľava platí?", a: "Iba na Mailhosting AI² Individual. Na tarif Business sa zľava 30 % nevzťahuje." },
+          { q: "Koľko schránok môžem mať?", a: "Neobmedzene – schránky, aliasy aj používatelia sú bez poplatku za používateľa (v rámci fair use)." },
+          { q: "Je k dispozícii antispam a zálohy?", a: "Áno, ochrana WEDOS.mx je v cene, zálohy sa robia denne a uchovávajú sa 90 dní." }
         ],
         blackFriday: [
           { q: 'Dokedy platí Black Friday akcia?', a: 'Akcia platí od 23. 11. do 6. 12. 2026. Niektoré kupóny majú obmedzený počet použití, preto odporúčame objednať včas.' },
@@ -871,7 +751,7 @@ export const translations = {
     title: 'Aktuelle Rabatt-Coupons für Vedos.cz',
     subtitle: 'Nutzen Sie aktuelle Rabatt-Coupons und sparen Sie bei Webhosting, Domains und anderen Dienstleistungen.',
     cta: 'Zu Vedos.cz',
-    homeTitle: 'Vedos Rabatt-Coupons 2026 - Bis zu 70% Rabatt auf Webhosting, VPS ON, VPS SSD und Domains',
+    homeTitle: "Vedos Rabatt-Coupons 2026 - Hosting AI² 30% Rabatt, Domains 50% Rabatt, VPS ON und VPS SSD",
     skipToContent: 'Zum Inhalt springen',
     privacyPolicy: 'Datenschutzerklärung',
     discountCode: 'Rabattcode',
@@ -920,16 +800,13 @@ export const translations = {
       notFoundText: 'Wählen Sie bitte einen der Blogartikel aus.'
     },
     coupons: {
-      webhostingNoLimit: 'Webhosting NoLimit und Extra 70% Rabatt',
-      webhostingLowCost: 'Webhosting LowCost, NoLimit und Extra 60% Rabatt',
+      hostingAi: "Hosting AI² (LowCost, NoLimit, Extra) 30% Rabatt",
       domains: '50% Rabatt auf Domains (.EU, .ONLINE, .STORE, .TECH, .SITE, .WEBSITE, .SPACE, .FUN)',
       vpsOn: 'VPS ON 33% Rabatt',
       vpsSsd: 'VPS SSD 25% Rabatt',
-      wordpressHosting: 'WordPress Hosting (WP LowCost + WP NoLimit) 50% Rabatt',
-      website: 'VEDOS WebSite 50% Rabatt',
       // cd: 'VEDOS CD 25% Rabatt',
       disk: 'VEDOS Disk 25% Rabatt',
-      mailhosting: 'Mailhosting 50% Rabatt',
+      mailhosting: "Mailhosting AI² Individual 30% Rabatt",
       blackFriday: 'Black Friday: Webhosting NoLimit 80% Rabatt (Gutschein BF26)',
       renewal: 'VERLÄNGERUNGS-Rabatt',
       renewalInfo: {
@@ -940,15 +817,10 @@ export const translations = {
       allCodes: 'Verfügbare Rabattcodes'
     },
     services: {
-      webhostingNoLimit: {
-        title: 'Webhosting NoLimit',
-        content: 'Das beliebteste und meistverkaufte Webhosting in Tschechien, ideal für WordPress, E-Shops und anspruchsvolle Projekte. Unbegrenzter Speicherplatz, stabile Leistung und 24/7-Support.',
-        cta: 'Mit 70% Rabatt bestellen'
-      },
-      webhostingLowCost: {
-        title: 'Webhosting LowCost und NoLimit',
-        content: '60% Rabatt auf Webhosting LowCost und NoLimit - die ideale Lösung für kleine und große Projekte.',
-        cta: 'Mit 60% Rabatt bestellen'
+      hostingAi: {
+        title: "Hosting AI²",
+        content: "Die neue Hosting-Generation von VEDOS, die Webhosting, WordPress-Hosting und WEDOS Website ersetzt. Tarife LowCost AI², NoLimit AI² und Extra AI² mit WEDOS.protection, inklusive CDN, Backups, E-Mail auf eigener Domain und Website-Erstellung mit KI. Jetzt 30% günstiger.",
+        cta: "Hosting AI² mit 30% Rabatt bestellen"
       },
       domains: {
         title: 'Domains',
@@ -965,16 +837,6 @@ export const translations = {
         content: 'Leistungsstarke virtuelle Server mit dedizierter Leistung und SSD-Festplatten. Garantierte Leistung und Verfügbarkeit für Ihre Projekte.',
         cta: 'VPS SSD mit 25% Rabatt erhalten'
       },
-      wordpressHosting: {
-        title: 'WordPress Hosting',
-        content: 'Spezielle 50% Rabattaktion für WordPress Hosting WP LowCost und WP NoLimit. Ideal für schnelle und sichere WordPress-Websites.',
-        cta: 'WordPress Hosting mit 50% Rabatt erhalten'
-      },
-      website: {
-        title: 'VEDOS WebSite',
-        content: 'Erstellen Sie Ihre eigene Website einfach und schnell. Jetzt mit 50% Rabatt auf den VEDOS WebSite-Service.',
-        cta: 'Website mit 50% Rabatt erstellen'
-      },
       // cd: {
       //   title: 'VEDOS CD',
       //   content: 'Cloud-Speicher für Ihre Daten. Nutzen Sie 25% Rabatt auf VEDOS CD-Dienste.',
@@ -986,9 +848,9 @@ export const translations = {
         cta: 'Mit 25% Rabatt erhalten'
       },
       mailhosting: {
-        title: 'Mailhosting',
-        content: 'Moderne E-Mail auf eigener Domain mit tschechischem Support. Stabile und sichere Dienstleistung mit Daten, die ausschließlich im Rechenzentrum in Tschechien gespeichert werden.',
-        cta: 'Mailhosting mit 50% Rabatt erhalten'
+        title: "Mailhosting AI² Individual",
+        content: "Business-E-Mail der neuen Generation auf eigener Domain: unbegrenzte Postfächer ohne Gebühr pro Nutzer, 90 Tage Backups, WEDOS.mx-Schutz und MCP-Connector für Claude oder ChatGPT. 30% Rabatt (gilt nicht für den Business-Tarif).",
+        cta: "Mailhosting mit 30% Rabatt sichern"
       },
       blackFriday: {
         title: 'Black Friday 2026',
@@ -1023,28 +885,21 @@ export const translations = {
       above: 'oben',
       faqTitle: 'Häufig gestellte Fragen',
       long: {
-        webhostingNoLimit: 'Webhosting NoLimit bietet stabile Leistung, unbegrenzten Speicher und ein hervorragendes Preis‑Leistungs‑Verhältnis für WordPress, WooCommerce und gängige CMS.\n\nDank regelmäßiger Aktionen zählt es zu den günstigsten Angeboten. Die Migration ist in der Regel in wenigen Minuten erledigt.',
-        webhostingLowCost: 'LowCost und NoLimit decken die meisten Anforderungen ab. LowCost eignet sich für kleinere Projekte, bei Wachstum empfiehlt sich NoLimit mit stärkeren Parametern.\n\nGutscheincodes reduzieren oft die Einrichtungsgebühr und die erste Abrechnungsperiode.',
+        hostingAi: "Hosting AI² ist die neue Generation des VEDOS-Webhostings. Seit dem 14. Dezember 2026 ersetzt es das bisherige Webhosting (LowCost, NoLimit, Extra), das WordPress-Hosting (WP LowCost, WP NoLimit) und WEDOS Website – alles in einem Produkt. Zur Wahl stehen drei Tarife: LowCost AI² für kleinere Websites, NoLimit AI² mit unbegrenztem Speicher, Git-Deploy, Staging und automatischer Migration sowie Extra AI² mit Node.js und der höchsten PHP-Leistung.\n\nJeder Tarif enthält WEDOS.protection NoLimit (DDoS, WAF, Bot-Schutz), CDN ohne Transferlimit, automatische HTTPS-Zertifikate, regelmäßige Backups und E-Mail auf eigener Domain. WordPress lässt sich mit einem Klick inklusive LiteSpeed Cache installieren. Ab NoLimit AI² können Sie Ihre Website mit KI erstellen und bearbeiten und das Hosting über einen MCP-Server mit Assistenten wie ChatGPT oder Claude verbinden.\n\nMit dem Rabattcode sparen Sie 30% auf LowCost AI², NoLimit AI² und Extra AI². Für WMS AI² Multihosting gilt er nicht.",
         vpsOn: 'VPS ON gibt volle Kontrolle – CPU, RAM und SSD‑Speicher auf zuverlässiger OpenNebula‑Infrastruktur. Geeignet für Anwendungen mit Root‑Zugriff, Isolation und Skalierbarkeit.\n\nDer Rabatt erleichtert Tests produktionsnaher Umgebungen.',
         vpsSsd: 'VPS SSD bietet ein ausgewogenes Preis-Leistungs-Verhältnis mit garantierten Parametern innerhalb von Modulen. Ideal für Projekte, die eine stabile und vorhersagbare Umgebung erfordern. Dank SSD-Festplatten sind Operationen sehr schnell.\n\nDer Rabatt gilt für die Einrichtung des Dienstes und ermöglicht Ihnen den Start mit einem professionellen virtuellen Server zu minimalen Kosten.',
-        wordpressHosting: 'WordPress Hosting WP LowCost und WP NoLimit ist speziell für Leistung und Einfachheit bei WordPress ausgelegt. Mit 50 % Rabatt starten Sie Blogs, Firmenwebsites oder WooCommerce-Projekte besonders günstig.\n\nDie Umgebung ist für modernes WordPress optimiert und einfach zu verwalten.',
         domains: 'Die Domainregistrierung ist der erste Schritt zur eigenen Website. Mit unserem Rabatt erhalten Sie beliebte Endungen wie .EU, .ONLINE oder .STORE zu einem Bruchteil des regulären Preises. Der Aktionspreis gilt für das erste Jahr der Registrierung.\n\nDarüber hinaus erhalten Sie zu jeder Domain eine grundlegende DNS-Verwaltung und die Möglichkeit der einfachen Anbindung an andere Vedos-Dienste.',
-        website: 'VEDOS WebSite ermöglicht den schnellen Aufbau einer Website ohne Programmierung. Vorlage wählen, Inhalte anpassen und veröffentlichen – ideal für kleine Unternehmen.\n\nDie Aktion macht professionelle Websites deutlich günstiger als Individualentwicklung.',
         disk: 'VEDOS Disk ist sicherer externer Speicher für Backups und Archivierung. Zugriff über FTP, rsync, SMB, SVN oder Git – einfach in Workflows integrierbar.\n\nDer Gutschein senkt die Kosten der Langzeitaufbewahrung.',
-        mailhosting: 'Mailhosting auf eigener Domain stärkt das professionelle Auftreten. Moderner Webmail, Anti‑Spam/Anti‑Virus, Daten in Rechenzentren in Tschechien.\n\nMit dem Rabatt richten Sie Firmen‑E‑Mail schnell und günstig ein.',
+        mailhosting: "Mailhosting AI² ist die neue Generation der Business-E-Mail auf eigener Domain. Der Tarif Individual umfasst 5 GB pro Domain (erweiterbar auf 505 GB), unbegrenzte Postfächer, Aliase und Nutzer ohne Gebühr pro Nutzer sowie bis zu 500 versendete E-Mails pro Tag.\n\nEnthalten sind Spam- und Virenschutz WEDOS.mx, tägliche Backups mit 90 Tagen Aufbewahrung, ActiveSync, Kalender und Kontakte, Zwei-Faktor-Authentifizierung und Post-Quanten-Verschlüsselung. Über den MCP-Connector können Sie E-Mails mit Assistenten wie Claude oder ChatGPT durchsuchen, zusammenfassen oder Antworten entwerfen.\n\nDer Rabattcode gewährt 30% auf den Tarif Individual. Für den Tarif Business gilt er nicht.",
         blackFriday: 'Black Friday ist der günstigste Zeitpunkt im Jahr, um eine neue Website zu starten oder eine bestehende umzuziehen. Webhosting NoLimit – das meistverkaufte Hosting in Tschechien mit unbegrenztem Speicher und 24/7-Support – gibt es im ersten Jahr 80% günstiger. NoLimit WP für WordPress ist 60% günstiger, Webhosting Extra 60%, Extra WP 40%, Mailhosting, VPS ON, VPS SSD und Disk 30% und dedizierte Server 10%.\n\nAuf der Black-Friday-Seite wird der Gutschein BF26 bei der Bestellung automatisch eingefügt. Auch Domains sind reduziert: .online, .store und .tech für 10 CZK im ersten Jahr (Gutscheine BF26NLN, BF26STR, BF26TCH) und .eu mit 40% Rabatt (Gutschein BF26EU). Die Rabatte gelten für neue Dienste und nur für den ersten Abrechnungszeitraum.',
         renewal: 'Mit dem Verlängerungsrabatt sparen Sie bei gleichbleibenden Parametern. Ideal für langfristige Projekte mit Fokus auf Stabilität. Newsletter beachten – oft mit attraktiven Codes.'
       },
       faqs: {
-        webhostingNoLimit: [
-          { q: 'Für wen ist NoLimit geeignet?', a: 'Für Unternehmenswebsites, Blogs, Magazine und kleine Shops auf WordPress.' },
-          { q: 'Kann ich von LowCost upgraden?', a: 'Ja, ein Upgrade ist jederzeit ohne Ausfall möglich.' },
-          { q: 'Gibt es HTTPS und Backups?', a: 'Ja, Let’s Encrypt/SSL und regelmäßige Backups gemäß Servicebedingungen.' }
-        ],
-        webhostingLowCost: [
-          { q: 'Reicht LowCost für kleine Websites?', a: 'Ja, und bei Bedarf können Sie auf NoLimit wechseln.' },
-          { q: 'Wie löse ich den Gutschein ein?', a: 'Geben Sie den Code im Warenkorb ein – der Preis aktualisiert sich sofort.' },
-          { q: 'Ist die Migration kompliziert?', a: 'Die meisten CMS bieten einfache Schritte. Der Support hilft bei Bedarf.' }
+        hostingAi: [
+          { q: "Was ist mit Webhosting und WordPress-Hosting passiert?", a: "VEDOS hat den Verkauf am 14. Dezember 2026 eingestellt. Ersetzt wurden sie durch Hosting AI², das klassisches Webhosting, WordPress-Hosting und Website-Erstellung ohne Programmierung in einem Produkt vereint. Alte Gutscheine für diese Dienste gelten nicht mehr." },
+          { q: "Für welche Tarife gilt der Rabatt von 30%?", a: "Für LowCost AI², NoLimit AI² und Extra AI². Nicht für WMS AI² Multihosting." },
+          { q: "Kann ich WordPress auf Hosting AI² betreiben?", a: "Ja. WordPress wird mit einem Klick inklusive LiteSpeed Cache installiert. Ab NoLimit AI² gibt es zusätzlich automatische Migration, Git-Deploy und Staging." },
+          { q: "Was können KI und MCP-Server?", a: "Ab NoLimit AI² können Sie Ihre Website mit KI erstellen oder bearbeiten und einen Assistenten (z. B. Claude oder ChatGPT) über den MCP-Server anbinden. Er kann Seiten bearbeiten, aus Git deployen, den Cache leeren sowie Backups erstellen und wiederherstellen." }
         ],
         domains: [
           { q: 'Für welche Endungen gilt der Rabatt?', a: 'Der Rabatt von 50 % gilt für die Domains .EU, .ONLINE, .STORE, .TECH, .SITE, .WEBSITE, .SPACE und .FUN.' },
@@ -1056,20 +911,15 @@ export const translations = {
           { q: 'Welche Technologien sind möglich?', a: 'Beliebige Linux‑Distributionen, Datenbanken, Docker u. v. m.' },
           { q: 'Ist die Leistung garantiert?', a: 'Sie wählen die Parameter. Plattform auf OpenNebula mit SSD‑Storage.' }
         ],
-        website: [
-          { q: 'Muss ich programmieren können?', a: 'Nein, Vorlage wählen, Inhalte bearbeiten, veröffentlichen – in Minuten.' },
-          { q: 'Geeignet für kleine Unternehmen?', a: 'Ja, schneller und budgetfreundlicher Webauftritt.' },
-          { q: 'Kann ich später wechseln?', a: 'Ja, bei höheren Anforderungen zu NoLimit und eigenem CMS.' }
-        ],
         disk: [
           { q: 'Wofür eignet sich Disk?', a: 'Für Backups, Archivierung und Datenaustausch außerhalb der eigenen Infrastruktur.' },
           { q: 'Ist die Übertragung sicher?', a: 'Ja, es stehen sichere Protokolle und Zugänge zur Verfügung.' },
           { q: 'Wie wähle ich die Kapazität?', a: 'Klein starten und bei Bedarf erweitern. Der Rabatt senkt Einstiegskosten.' }
         ],
         mailhosting: [
-          { q: 'Unterstützen Sie eigene Domains?', a: 'Ja, E‑Mails laufen auf Ihrer Domain – professionell und vertrauenswürdig.' },
-          { q: 'Gibt es Anti‑Spam?', a: 'Ja, Anti‑Spam und Anti‑Virus sowie moderner Webmail sind enthalten.' },
-          { q: 'Wie viele Postfächer sind möglich?', a: 'Die Anzahl lässt sich flexibel erweitern.' }
+          { q: "Für welchen Tarif gilt der Rabatt?", a: "Nur für Mailhosting AI² Individual. Für den Tarif Business gilt der Rabatt von 30% nicht." },
+          { q: "Wie viele Postfächer kann ich haben?", a: "Unbegrenzt – Postfächer, Aliase und Nutzer ohne Gebühr pro Nutzer (Fair Use)." },
+          { q: "Sind Spamschutz und Backups enthalten?", a: "Ja, WEDOS.mx ist inklusive, Backups laufen täglich und werden 90 Tage aufbewahrt." }
         ],
         blackFriday: [
           { q: 'Wie lange läuft die Black-Friday-Aktion?', a: 'Die Aktion läuft vom 23.11. bis 6.12.2026. Einige Gutscheine sind in der Anzahl begrenzt, daher lohnt sich eine frühe Bestellung.' },
@@ -1088,7 +938,7 @@ export const translations = {
     title: 'Coupon Sconto Attuali per Vedos.cz',
     subtitle: 'Usa i coupon sconto attuali e risparmia su hosting web, domini e altri servizi.',
     cta: 'Vai a Vedos.cz',
-    homeTitle: 'Coupon Sconto Vedos 2026 - Fino al 70% di sconto su Webhosting, VPS ON, VPS SSD e Domini',
+    homeTitle: "Coupon Sconto Vedos 2026 - Hosting AI² sconto 30%, Domini sconto 50%, VPS ON e VPS SSD",
     skipToContent: 'Vai al contenuto',
     privacyPolicy: 'Informativa sulla privacy',
     discountCode: 'Codice sconto',
@@ -1137,15 +987,12 @@ export const translations = {
       notFoundText: 'Scegli uno degli articoli del blog.'
     },
     coupons: {
-      webhostingNoLimit: 'Webhosting NoLimit e sconto Extra del 70%',
-      webhostingLowCost: 'Webhosting LowCost, NoLimit e sconto Extra del 60%',
+      hostingAi: "Hosting AI² (LowCost, NoLimit, Extra) sconto 30%",
       domains: '50% di sconto su domini (.EU, .ONLINE, .STORE, .TECH, .SITE, .WEBSITE, .SPACE, .FUN)',
       vpsOn: 'VPS ON sconto del 33%',
       vpsSsd: 'VPS SSD sconto del 25%',
-      wordpressHosting: 'WordPress hosting (WP LowCost + WP NoLimit) sconto del 50%',
-      website: 'VEDOS WebSite sconto del 50%',
       disk: 'VEDOS Disk sconto del 25%',
-      mailhosting: 'Mailhosting sconto del 50%',
+      mailhosting: "Mailhosting AI² Individual sconto 30%",
       blackFriday: 'Black Friday: Webhosting NoLimit sconto del 80% (coupon BF26)',
       renewal: 'Sconto RINNOVO',
       renewalInfo: {
@@ -1156,15 +1003,10 @@ export const translations = {
       allCodes: 'Codici Sconto Disponibili'
     },
     services: {
-      webhostingNoLimit: {
-        title: 'Webhosting NoLimit',
-        content: 'L\'hosting web più popolare e venduto nella Repubblica Ceca, ideale per WordPress, e-commerce e progetti impegnativi. Spazio illimitato, prestazioni stabili e supporto 24/7.',
-        cta: 'Ordina con il 70% di sconto'
-      },
-      webhostingLowCost: {
-        title: 'Webhosting LowCost e NoLimit',
-        content: 'Sconto del 60% su Webhosting LowCost e NoLimit - soluzione perfetta per progetti piccoli e grandi.',
-        cta: 'Ordina con il 60% di sconto'
+      hostingAi: {
+        title: "Hosting AI²",
+        content: "La nuova generazione di hosting VEDOS che ha sostituito Webhosting, hosting WordPress e WEDOS Website. Piani LowCost AI², NoLimit AI² ed Extra AI² con WEDOS.protection, CDN incluso, backup, email sul proprio dominio e creazione del sito con l'AI. Ora con il 30% di sconto.",
+        cta: "Ordina Hosting AI² con il 30% di sconto"
       },
       domains: {
         title: 'Domini',
@@ -1181,25 +1023,15 @@ export const translations = {
         content: 'Potenti server virtuali con prestazioni dedicate e dischi SSD. Prestazioni e disponibilità garantite per i tuoi progetti.',
         cta: 'Ottieni VPS SSD con il 25% di sconto'
       },
-      wordpressHosting: {
-        title: 'WordPress hosting',
-        content: 'Sconto speciale del 50% su WordPress hosting WP LowCost e WP NoLimit. Perfetto per siti WordPress veloci, stabili e sicuri.',
-        cta: 'Ottieni WordPress hosting con il 50% di sconto'
-      },
-      website: {
-        title: 'VEDOS WebSite',
-        content: 'Crea il tuo sito web facilmente e velocemente. Ora con il 50% di sconto sul servizio VEDOS WebSite.',
-        cta: 'Crea sito con il 50% di sconto'
-      },
       disk: {
         title: 'VEDOS Disk',
         content: 'Archiviazione sicura per i tuoi dati. Spazio disco con accesso FTP, rsync, SMB, SVN e Git. Da 30 GB a multipli di TB.',
         cta: 'Ottieni con il 25% di sconto'
       },
       mailhosting: {
-        title: 'Mailhosting',
-        content: 'Email moderna sul tuo dominio con supporto ceco. Servizio stabile e sicuro con dati archiviati esclusivamente nel datacenter nella Repubblica Ceca.',
-        cta: 'Ottieni mailhosting con il 50% di sconto'
+        title: "Mailhosting AI² Individual",
+        content: "Email aziendale di nuova generazione sul proprio dominio: caselle illimitate senza costi per utente, 90 giorni di backup, protezione WEDOS.mx e connettore MCP per Claude o ChatGPT. Sconto del 30% (non valido per il piano Business).",
+        cta: "Ottieni mailhosting con il 30% di sconto"
       },
       blackFriday: {
         title: 'Black Friday 2026',
@@ -1234,28 +1066,21 @@ export const translations = {
       above: 'sopra',
       faqTitle: 'Domande Frequenti',
       long: {
-        webhostingNoLimit: 'Webhosting NoLimit è una scelta bilanciata per progetti che necessitano di prestazioni stabili, spazio illimitato e ottimo rapporto qualità-prezzo. Gestisce facilmente WordPress, WooCommerce e le piattaforme CMS più popolari.\n\nCon promozioni ricorrenti, appartiene alle opzioni più convenienti sul mercato. La migrazione è semplice e la maggior parte dei siti può essere lanciata in pochi minuti.',
-        webhostingLowCost: 'LowCost e NoLimit coprono le esigenze della maggior parte dei siti web. LowCost è perfetto per siti personali, blog e piccole pagine aziendali. Se prevedi una crescita, considera NoLimit con parametri database e PHP più potenti.\n\nI codici sconto riducono solitamente la tariffa di attivazione e il primo periodo di fatturazione, così risparmi fin dall\'inizio.',
+        hostingAi: "Hosting AI² è la nuova generazione dell'hosting VEDOS. Dal 14 dicembre 2026 sostituisce il precedente Webhosting (LowCost, NoLimit, Extra), l'hosting WordPress (WP LowCost, WP NoLimit) e WEDOS Website: ora tutto è in un unico prodotto. Si può scegliere tra tre piani: LowCost AI² per siti più piccoli, NoLimit AI² con spazio illimitato, Git deploy, staging e migrazione automatica, ed Extra AI² con Node.js e le massime prestazioni PHP.\n\nOgni piano include WEDOS.protection NoLimit (DDoS, WAF, protezione dai bot), CDN senza limiti di traffico, certificati HTTPS automatici, backup regolari ed email sul proprio dominio. WordPress si installa con un clic insieme a LiteSpeed Cache. Dal piano NoLimit AI² è possibile creare e modificare il sito con l'intelligenza artificiale e collegare l'hosting ad assistenti come ChatGPT o Claude tramite un server MCP.\n\nIl codice sconto fa risparmiare il 30% sui piani LowCost AI², NoLimit AI² ed Extra AI². Non vale per il multihosting WMS AI².",
         vpsOn: 'VPS ON ti offre pieno controllo – scegli CPU, RAM e storage SSD su una infrastruttura OpenNebula affidabile. È adatto per applicazioni che richiedono accesso root, isolamento e capacità di scalare.\n\nLo sconto ti aiuta a validare ambienti simili alla produzione a un costo inferiore e scalare successivamente.',
         vpsSsd: 'VPS SSD offre un rapporto qualità-prezzo equilibrato con parametri garantiti all\'interno dei moduli. È ideale per progetti che richiedono un ambiente stabile e prevedibile. Grazie ai dischi SSD, le operazioni sono molto veloci.\n\nLo sconto si applica all\'attivazione del servizio e ti permette di iniziare con un server virtuale professionale a un costo minimo.',
-        wordpressHosting: 'WordPress hosting WP LowCost e WP NoLimit è pensato per prestazioni elevate su WordPress. Con lo sconto del 50% puoi avviare blog, siti aziendali o WooCommerce a costi contenuti.\n\nL\'ambiente è ottimizzato per WordPress moderno e per una gestione semplice.',
         domains: 'La registrazione del dominio è il primo passo verso il tuo sito web. Con il nostro sconto, puoi ottenere estensioni popolari come .EU, .ONLINE o .STORE a una frazione del prezzo normale. Il prezzo promozionale si applica al primo anno di registrazione.\n\nInoltre, ottieni la gestione DNS di base con ogni dominio e la possibilità di una facile connessione con altri servizi Vedos.',
-        website: 'VEDOS WebSite ti permette di costruire un sito web senza codificare. Scegli un template, modifica i contenuti e pubblica. È ideale per liberi professionisti e piccole imprese che vogliono andare online rapidamente.\n\nLa promozione rende i siti web dall\'aspetto professionale molto convenienti rispetto allo sviluppo personalizzato.',
         disk: 'VEDOS Disk è uno storage remoto sicuro per backup e archivi. L\'accesso tramite FTP, rsync, SMB, SVN o Git si integra facilmente con i tuoi flussi di lavoro. Adatto per aziende e privati che necessitano di spazio affidabile al di fuori della propria infrastruttura.\n\nIl coupon riduce il costo totale della conservazione dei dati a lungo termine.',
-        mailhosting: 'Il Mailhosting sul tuo dominio migliora la tua immagine professionale. Ottieni webmail moderna, protezione antivirus e antispam, con dati archiviati nella Repubblica Ceca. È facile aggiungere caselle di posta e configurare alias.\n\nCon lo sconto, puoi configurare la posta aziendale rapidamente e a prezzi accessibili.',
+        mailhosting: "Mailhosting AI² è la nuova generazione di email aziendale sul proprio dominio. Il piano Individual include 5 GB per dominio (espandibili fino a 505 GB), caselle, alias e utenti illimitati senza costi per utente e fino a 500 email inviate al giorno.\n\nSono inclusi la protezione antispam e antivirus WEDOS.mx, backup giornalieri conservati per 90 giorni, ActiveSync, calendari e contatti, autenticazione a due fattori e crittografia post-quantistica. Tramite il connettore MCP puoi cercare e riassumere la posta o preparare risposte con assistenti come Claude o ChatGPT.\n\nIl codice sconto offre il 30% sul piano Individual. Non vale per il piano Business.",
         blackFriday: 'Il Black Friday è il momento più conveniente dell’anno per lanciare un nuovo sito o trasferire quello esistente. Il webhosting NoLimit – l’hosting più venduto in Repubblica Ceca, con spazio illimitato e supporto 24/7 – è scontato del 80% per il primo anno. NoLimit WP per WordPress è scontato del 60%, Webhosting Extra del 60%, Extra WP del 40%, mailhosting, VPS ON, VPS SSD e Disk del 30% e i server dedicati del 10%.\n\nSulla pagina Black Friday il coupon BF26 viene applicato automaticamente all’ordine. Anche i domini sono scontati: .online, .store e .tech a 10 CZK per il primo anno (coupon BF26NLN, BF26STR, BF26TCH) e .eu con il 40% di sconto (coupon BF26EU). Gli sconti valgono per i nuovi servizi e solo per il primo periodo di fatturazione.',
         renewal: 'Gli sconti sul rinnovo riducono i costi mantenendo i parametri del servizio correnti. Ottimo per progetti a lungo termine che beneficiano di stabilità e funzionamento ininterrotto. Segui la newsletter – spesso include generosi codici di rinnovo.'
       },
       faqs: {
-        webhostingNoLimit: [
-          { q: 'Per chi è adatto NoLimit?', a: 'Per siti aziendali, blog, magazine e piccoli e-shop su WordPress, con prestazioni ampie e spazio illimitato.' },
-          { q: 'Posso passare da LowCost a NoLimit?', a: 'Sì, puoi aggiornare in qualsiasi momento senza tempi di inattività del servizio.' },
-          { q: 'Sono disponibili HTTPS e backup?', a: 'Sì, Let\'s Encrypt/SSL e backup regolari sono disponibili secondo la politica del servizio.' }
-        ],
-        webhostingLowCost: [
-          { q: 'LowCost è sufficiente per un piccolo sito?', a: 'Sì, è adatto per siti personali e di piccole imprese. Puoi passare a NoLimit in seguito.' },
-          { q: 'Come applico il coupon?', a: 'Inserisci il codice al momento del pagamento e conferma; il prezzo si aggiorna immediatamente.' },
-          { q: 'La migrazione è difficile?', a: 'La maggior parte delle piattaforme CMS ha semplici passaggi di migrazione. Il supporto può aiutare se necessario.' }
+        hostingAi: [
+          { q: "Cosa è successo a Webhosting e hosting WordPress?", a: "VEDOS ha interrotto la vendita il 14 dicembre 2026. Sono stati sostituiti da Hosting AI², che unisce hosting classico, hosting WordPress e creazione di siti senza programmazione in un unico prodotto. I vecchi coupon per questi servizi non sono più validi." },
+          { q: "A quali piani si applica lo sconto del 30%?", a: "A LowCost AI², NoLimit AI² ed Extra AI². Non si applica al multihosting WMS AI²." },
+          { q: "Posso usare WordPress su Hosting AI²?", a: "Sì. WordPress si installa con un clic insieme a LiteSpeed Cache. Dal piano NoLimit AI² sono disponibili anche migrazione automatica, Git deploy e staging." },
+          { q: "Cosa possono fare l'AI e il server MCP?", a: "Dal piano NoLimit AI² puoi creare o modificare il sito con l'AI e collegare un assistente (ad es. Claude o ChatGPT) tramite il server MCP, che può modificare pagine, fare deploy da Git, svuotare la cache e creare o ripristinare backup." }
         ],
         domains: [
           { q: 'Per quali estensioni vale lo sconto?', a: 'Lo sconto del 50% si applica ai domini .EU, .ONLINE, .STORE, .TECH, .SITE, .WEBSITE, .SPACE e .FUN.' },
@@ -1267,20 +1092,15 @@ export const translations = {
           { q: 'Quali tecnologie posso usare?', a: 'Qualsiasi distribuzione Linux, database, Docker e altro – secondo la tua configurazione.' },
           { q: 'Le prestazioni sono garantite?', a: 'Selezioni tu i parametri. La piattaforma funziona su OpenNebula con storage SSD.' }
         ],
-        website: [
-          { q: 'Devo saper programmare?', a: 'No, scegli un template e modifica i contenuti in un editor. Pubblica in pochi minuti.' },
-          { q: 'È adatto per piccole imprese?', a: 'Sì, un modo rapido e conveniente per presentare i tuoi servizi e contatti.' },
-          { q: 'Posso passare all\'hosting in seguito?', a: 'Sì, passa a NoLimit e al tuo CMS quando hai bisogno di maggiore flessibilità.' }
-        ],
         disk: [
           { q: 'A cosa serve Disk?', a: 'Per backup, archiviazione e condivisione di dati al di fuori della tua infrastruttura con più protocolli di accesso.' },
           { q: 'Il trasferimento dati è sicuro?', a: 'Sì, protocolli sicuri e metodi di accesso sono disponibili a seconda della configurazione.' },
           { q: 'Come scegliere la capacità?', a: 'Inizia con un piano più piccolo e scala secondo necessità. Lo sconto riduce i costi iniziali.' }
         ],
         mailhosting: [
-          { q: 'Supportate il mio dominio?', a: 'Sì, l\'email funziona sul tuo dominio per una presenza professionale e affidabile.' },
-          { q: 'È incluso l\'antispam?', a: 'Sì, protezione antispam e antivirus con webmail moderna sono inclusi.' },
-          { q: 'Quante caselle di posta posso avere?', a: 'Puoi facilmente aggiungere più caselle di posta man mano che il tuo team cresce.' }
+          { q: "A quale piano si applica lo sconto?", a: "Solo a Mailhosting AI² Individual. Lo sconto del 30% non vale per il piano Business." },
+          { q: "Quante caselle posso avere?", a: "Illimitate: caselle, alias e utenti senza costi per utente (fair use)." },
+          { q: "Antispam e backup sono inclusi?", a: "Sì, WEDOS.mx è incluso e i backup sono giornalieri e conservati per 90 giorni." }
         ],
         blackFriday: [
           { q: 'Fino a quando è valida la promozione Black Friday?', a: 'La promozione è valida dal 23.11 al 6.12.2026. Alcuni coupon hanno un numero limitato di utilizzi, quindi conviene ordinare presto.' },
