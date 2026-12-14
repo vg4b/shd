@@ -1,11 +1,23 @@
 import React, { useEffect } from "react";
 import Layout from "../components/Layout";
+import { useLanguage } from "../contexts/LanguageContext";
+import { useSeo } from "../hooks/useSeo";
 
 const PrivacyPolicyPage: React.FC = () => {
+  const { language } = useLanguage();
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = "Zásady ochrany osobních údajů | slevy-hosting-domeny.cz";
   }, []);
+  // The policy is published in Czech only
+  useSeo({
+    title: "Zásady ochrany osobních údajů | slevy-hosting-domeny.cz",
+    description:
+      "Jaké osobní údaje web slevy-hosting-domeny.cz zpracovává, jak používá cookies a affiliate odkazy a jaká máte práva.",
+    path: "privacy",
+    language,
+    canonicalLanguage: "cs",
+    alternates: false,
+  });
 
   // Content is primarily in Czech as per request and legal context of the query
   return (

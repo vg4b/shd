@@ -3,6 +3,7 @@ import { Link, useParams } from "react-router-dom";
 import Layout from "../components/Layout";
 import { useLanguage } from "../contexts/LanguageContext";
 import { getBlogPostBySlug, getEstimatedReadingMinutes } from "../blog/posts";
+import { useSeo, pageUrl, SITE_URL } from "../hooks/useSeo";
 
 const BlogPostPage: React.FC = () => {
   const { slug } = useParams();
@@ -21,8 +22,16 @@ const BlogPostPage: React.FC = () => {
 
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = post ? `${post.title} | ${t("blog.title")}` : t("blog.notFoundTitle");
-  }, [post, t]);
+  }, []);
+  useSeo({
+    title: post ? `${post.title} | ${t("blog.title")}` : t("blog.notFoundTitle"),
+    description: post ? post.excerpt : t("blog.notFoundText"),
+    path: post ? `blog/${post.slug}` : "blog",
+    language,
+    // Each post exists in one language only, so it is canonical there
+    canonicalLanguage: post ? post.language : language,
+    alternates: false,
+  });
 
   if (!post) {
     return (
@@ -78,6 +87,21 @@ const BlogPostPage: React.FC = () => {
             </ul>
           </section>
         )}
+
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Article",
+            headline: post.title,
+            description: post.excerpt,
+            inLanguage: post.language,
+            datePublished: post.publishedAt,
+            dateModified: post.updatedAt ?? post.publishedAt,
+            url: pageUrl(`blog/${post.slug}`, post.language),
+            author: { "@type": "Person", name: "Václav Gabriel" },
+            publisher: { "@id": `${SITE_URL}/#organization`, "@type": "Organization", name: "Slevy Hosting Domény" },
+          })}
+        </script>
 
         <div className="mt-4">
           <Link to={withLanguage("blog")} className="btn-modern btn-modern-outline">

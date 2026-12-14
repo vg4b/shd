@@ -6,6 +6,7 @@ import Layout from '../components/Layout';
 import InfoTile from '../components/InfoTile';
 import { validCoupons } from '../coupons';
 import { translations } from '../i18n/translations';
+import { useSeo, currentMonthLabel } from '../hooks/useSeo';
 
 interface VoucherPageProps {
   category: keyof typeof validCoupons;
@@ -56,97 +57,19 @@ const VoucherPage: React.FC<VoucherPageProps> = ({ category }) => {
     window.scrollTo(0, 0);
   }, []);
 
-  // SEO meta tags
-  useEffect(() => {
-    const categorySlug = category.replace(/([A-Z])/g, '-$1').toLowerCase().replace(/^-/, '');
-    const currentUrl = `https://slevy-hosting-domeny.cz${language === 'cs' ? '' : `/${language}`}/${categorySlug}/`;
-    const title = `${t(`${serviceKey}.title` as any)} - ${t('discountCode')}: ${couponData.code} | slevy-hosting-domeny.cz`;
-    const description = `${t(`${serviceKey}.content` as any)} ${t('discountCode')}: ${couponData.code}. ${t('validUntil')} ${couponData.validUntil}.`;
-    
-    document.title = title;
-    
-    // Update lang attribute
-    document.documentElement.lang = language;
-    
-    // Update meta description
-    let metaDescription = document.querySelector('meta[name="description"]');
-    if (!metaDescription) {
-      metaDescription = document.createElement('meta');
-      metaDescription.setAttribute('name', 'description');
-      document.head.appendChild(metaDescription);
-    }
-    metaDescription.setAttribute('content', description);
-
-    // Update canonical URL
-    let canonical = document.querySelector('link[rel="canonical"]');
-    if (!canonical) {
-      canonical = document.createElement('link');
-      canonical.setAttribute('rel', 'canonical');
-      document.head.appendChild(canonical);
-    }
-    canonical.setAttribute('href', currentUrl);
-
-    // Update hreflang tags
-    const languages = ['cs', 'en', 'sk', 'de', 'pl', 'it'];
-    languages.forEach(lang => {
-      let hreflang = document.querySelector(`link[hreflang="${lang}"]`);
-      if (!hreflang) {
-        hreflang = document.createElement('link');
-        hreflang.setAttribute('rel', 'alternate');
-        hreflang.setAttribute('hreflang', lang);
-        document.head.appendChild(hreflang);
-      }
-      const langUrl = `https://slevy-hosting-domeny.cz${lang === 'cs' ? '' : `/${lang}`}/${categorySlug}/`;
-      hreflang.setAttribute('href', langUrl);
-    });
-
-    // Update Open Graph tags
-    let ogTitle = document.querySelector('meta[property="og:title"]');
-    if (!ogTitle) {
-      ogTitle = document.createElement('meta');
-      ogTitle.setAttribute('property', 'og:title');
-      document.head.appendChild(ogTitle);
-    }
-    ogTitle.setAttribute('content', title);
-
-    let ogDescription = document.querySelector('meta[property="og:description"]');
-    if (!ogDescription) {
-      ogDescription = document.createElement('meta');
-      ogDescription.setAttribute('property', 'og:description');
-      document.head.appendChild(ogDescription);
-    }
-    ogDescription.setAttribute('content', description);
-
-    let ogUrl = document.querySelector('meta[property="og:url"]');
-    if (!ogUrl) {
-      ogUrl = document.createElement('meta');
-      ogUrl.setAttribute('property', 'og:url');
-      document.head.appendChild(ogUrl);
-    }
-    ogUrl.setAttribute('content', currentUrl);
-
-    // Update locale
-    let ogLocale = document.querySelector('meta[property="og:locale"]');
-    if (!ogLocale) {
-      ogLocale = document.createElement('meta');
-      ogLocale.setAttribute('property', 'og:locale');
-      document.head.appendChild(ogLocale);
-    }
-    const localeMap: Record<string, string> = {
-      cs: 'cs_CZ',
-      en: 'en_US',
-      sk: 'sk_SK',
-      de: 'de_DE',
-      pl: 'pl_PL',
-      it: 'it_IT'
-    };
-    ogLocale.setAttribute('content', localeMap[language] || 'cs_CZ');
-
-    // Cleanup function to reset title when component unmounts
-    return () => {
-      document.title = `${t('title')} | slevy-hosting-domeny.cz`;
-    };
-  }, [t, category, couponData, serviceKey, language]);
+  const categorySlug = category.replace(/([A-Z])/g, '-$1').toLowerCase().replace(/^-/, '');
+  const serviceTitle = t(`${serviceKey}.title` as any);
+  const discountLabel = couponData.discount
+    ? ['cs', 'sk', 'de'].includes(language)
+      ? ` −${couponData.discount}\u00a0%`
+      : ` -${couponData.discount}%`
+    : '';
+  useSeo({
+    title: `${serviceTitle}${discountLabel} | ${t('discountCode')} Vedos ${currentMonthLabel(language)}`,
+    description: `${t(`${serviceKey}.content` as any)} ${t('discountCode')}: ${couponData.code}. ${t('validUntil')} ${couponData.validUntil}.`,
+    path: categorySlug,
+    language,
+  });
 
   const getIconForCategory = (cat: string): "hosting" | "vps" | "domain" | "website" | "disk" | "mail" | "renewal" => {
     if (cat === 'hostingAi') return 'hosting';

@@ -1,32 +1,8 @@
 const fs = require("fs");
 const path = require("path");
 
-const languages = ["cs", "en", "pl", "sk", "de", "it"];
-const routes = [
-  "",
-  "hosting-ai",
-  // Legacy routes kept so old links still resolve (they render Hosting AI²)
-  "webhosting-nolimit",
-  "webhosting-lowcost",
-  "domains",
-  "vps-on",
-  "vps-ssd",
-  "wordpress-hosting",
-  "website",
-  "disk",
-  "mailhosting",
-  "renewal",
-  "black-friday",
-  "blog",
-  "blog/wordpress-hosting-lowcost-vs-nolimit",
-  "blog/vps-on-vs-vps-ssd",
-  "blog/jak-vybrat-domenu-a-neudelat-chybu",
-  "blog/how-to-choose-wordpress-hosting-2026",
-  "blog/jak-wybrac-vps-na-start",
-  "blog/ako-vybrat-webhosting-pre-firemny-web",
-  "blog/domain-fuer-unternehmen-auswaehlen",
-  "blog/hosting-wordpress-guida-rapida",
-];
+// Shared with scripts/prerender.ts
+const { languages, routes } = require("./routes.json");
 const buildDir = path.join(__dirname, "../build");
 
 // Create directories and copy files for all routes
