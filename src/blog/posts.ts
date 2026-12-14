@@ -19,7 +19,9 @@ export const blogPosts: BlogPost[] = [
     category: "WordPress hosting",
     language: "cs",
     publishedAt: "2026-02-17",
+    updatedAt: "2026-12-14",
     content: [
+      "Aktualizace 14. 12. 2026: VEDOS ukončil prodej WordPress hostingu (WP LowCost, WP NoLimit) i klasického Webhostingu. Nahradil je Hosting AI² s tarify LowCost AI², NoLimit AI² a Extra AI², kde WordPress nainstalujete jedním kliknutím. Úvahy níže platí obdobně: LowCost AI² pro menší weby, NoLimit AI² pro rostoucí projekty. Aktuální slevu 30 % najdete u kupónu na Hosting AI².",
       "WordPress hosting je dnes nejrychlejší cesta, jak spustit blog, firemní web nebo menší e-shop. U VEDOS najdete dvě hlavní varianty: WP LowCost a WP NoLimit.",
       "WP LowCost je ideální pro menší projekty, kde je důležitá cena a jednoduchý start. Hodí se pro osobní blogy, weby živnostníků nebo menší prezentační stránky.",
       "WP NoLimit je lepší volba pro firemní weby a projekty, které rostou. Pokud očekáváte vyšší návštěvnost, více pluginů nebo náročnější šablonu, NoLimit vám dá větší rezervu výkonu.",
@@ -29,8 +31,8 @@ export const blogPosts: BlogPost[] = [
     ],
     productLinks: [
       {
-        label: "WordPress hosting (WP LowCost + WP NoLimit)",
-        url: "https://www.vedos.cz/wordpress-hosting/?ap=Lf2pCY"
+        label: "Hosting AI² (LowCost AI², NoLimit AI², Extra AI²)",
+        url: "https://vedos.cz/webhosting/?ap=Lf2pCY"
       }
     ]
   },
@@ -102,8 +104,8 @@ export const blogPosts: BlogPost[] = [
     ],
     productLinks: [
       {
-        label: "WordPress hosting offer",
-        url: "https://www.vedos.cz/en/wordpress-hosting/?ap=Lf2pCY"
+        label: "Hosting AI² offer (WordPress ready)",
+        url: "https://vedos.cz/en/webhosting/?ap=Lf2pCY"
       }
     ]
   },
@@ -150,8 +152,8 @@ export const blogPosts: BlogPost[] = [
     ],
     productLinks: [
       {
-        label: "Webhosting NoLimit",
-        url: "https://order.wedos.com/sk/webhosting/order.html?step=1&coupon_code=XFSMA9P6V5&variant=nolimit&ap=Lf2pCY"
+        label: "Hosting AI²",
+        url: "https://vedos.cz/sk/webhosting/?ap=Lf2pCY"
       }
     ]
   },
@@ -194,8 +196,8 @@ export const blogPosts: BlogPost[] = [
     ],
     productLinks: [
       {
-        label: "Offerta WordPress hosting",
-        url: "https://www.vedos.cz/en/wordpress-hosting/?ap=Lf2pCY"
+        label: "Offerta Hosting AI² (pronto per WordPress)",
+        url: "https://vedos.cz/en/webhosting/?ap=Lf2pCY"
       }
     ]
   }

@@ -4,13 +4,10 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 import './App.css';
 import { LanguageProvider } from './contexts/LanguageContext';
 import HomePage from './pages/HomePage';
-import WebhostingNoLimitPage from './pages/WebhostingNoLimitPage';
-import WebhostingLowCostPage from './pages/WebhostingLowCostPage';
+import HostingAiPage from './pages/HostingAiPage';
 import DomainsPage from './pages/DomainsPage';
 import VpsOnPage from './pages/VpsOnPage';
 import VpsSsdPage from './pages/VpsSsdPage';
-import WordpressHostingPage from './pages/WordpressHostingPage';
-import WebsitePage from './pages/WebsitePage';
 // import CdPage from './pages/CdPage';
 import DiskPage from './pages/DiskPage';
 import MailhostingPage from './pages/MailhostingPage';
@@ -23,13 +20,15 @@ import BlogPostPage from './pages/BlogPostPage';
 const AppContent: React.FC = () => {
   const routes = [
     { path: "", element: <HomePage /> },
-    { path: "webhosting-nolimit", element: <WebhostingNoLimitPage /> },
-    { path: "webhosting-lowcost", element: <WebhostingLowCostPage /> },
+    { path: "hosting-ai", element: <HostingAiPage /> },
+    // Legacy URLs of services replaced by Hosting AI² (canonical -> /hosting-ai/)
+    { path: "webhosting-nolimit", element: <HostingAiPage /> },
+    { path: "webhosting-lowcost", element: <HostingAiPage /> },
+    { path: "wordpress-hosting", element: <HostingAiPage /> },
+    { path: "website", element: <HostingAiPage /> },
     { path: "domains", element: <DomainsPage /> },
     { path: "vps-on", element: <VpsOnPage /> },
     { path: "vps-ssd", element: <VpsSsdPage /> },
-    { path: "wordpress-hosting", element: <WordpressHostingPage /> },
-    { path: "website", element: <WebsitePage /> },
     { path: "disk", element: <DiskPage /> },
     { path: "mailhosting", element: <MailhostingPage /> },
     { path: "renewal", element: <RenewalPage /> },

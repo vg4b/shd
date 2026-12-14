@@ -3,13 +3,10 @@ export const validCoupons = {
     code: "BF26",
     validUntil: "6.12.2026",
   },
-  webhostingNoLimit: {
-    code: "WN2616TWAJ",
-    validUntil: "31.12.2026",
-  },
-  webhostingLowCost: {
-    code: "WN251YEAKI",
-    validUntil: "10.12.2025",
+  // Hosting AI² replaced Webhosting, WordPress hosting and WEDOS Website on 14.12.2026
+  hostingAi: {
+    code: "WAI27A5WQX",
+    validUntil: "31.12.2027",
   },
   vpsOn: {
     code: "VN261OVUUB",
@@ -19,21 +16,14 @@ export const validCoupons = {
     code: "VD261L7JYS",
     validUntil: "31.12.2026",
   },
-  wordpressHosting: {
-    code: "WPXLXGI30H",
-    validUntil: "31.12.2026",
-  },
-  website: {
-    code: "WS251YW5UR",
-    validUntil: "10.12.2025",
-  },
   disk: {
     code: "WD261YSHIV",
     validUntil: "31.12.2026",
   },
+  // Mailhosting AI² Individual only (not valid for Business)
   mailhosting: {
-    code: "MH2614WLTJ",
-    validUntil: "31.12.2026",
+    code: "MAI272SH5M",
+    validUntil: "31.12.2027",
   },
   renewal: {
     code: "N16PR",
