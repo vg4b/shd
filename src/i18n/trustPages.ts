@@ -28,7 +28,7 @@ export const aboutPage: Record<Language, TrustPage> = {
     heading: 'O projektu slevy-hosting-domeny.cz',
     paragraphs: [
       'Slevy-hosting-domeny.cz je nezávislý přehled slevových kódů na hostingové služby VEDOS (vedos.cz), které provozuje česká společnost WEDOS. Najdete tu kupóny na Hosting AI², Mailhosting AI², domény, virtuální servery VPS ON a VPS SSD, zálohovací úložiště Disk i kód na prodloužení služeb.',
-      'Web provozuje Václav Gabriel, webový vývojář z Brna (FixWeb.cz). Každý kód před zveřejněním ověřujeme přímo v objednávkovém formuláři VEDOS: zkontrolujeme, na které tarify se sleva vztahuje, o kolik sníží cenu a do kdy platí. Když služba skončí nebo kód přestane platit, kupón z webu stáhneme a stránku aktualizujeme.',
+      'Každý kód před zveřejněním ověřujeme přímo v objednávkovém formuláři VEDOS: zkontrolujeme, na které tarify se sleva vztahuje, o kolik sníží cenu a do kdy platí. Když služba skončí nebo kód přestane platit, kupón z webu stáhneme a stránku aktualizujeme.',
       'Projekt se financuje přes partnerský (affiliate) program WEDOS. Když si přes náš odkaz objednáte službu, dostaneme provizi; vy přitom platíte stejně, s kupónem dokonce méně. Na výběr kódů ani na obsah článků nemá WEDOS vliv a nejsme oficiálním webem VEDOS ani WEDOS.',
     ],
   },
@@ -38,7 +38,7 @@ export const aboutPage: Record<Language, TrustPage> = {
     heading: 'O projekte slevy-hosting-domeny.cz',
     paragraphs: [
       'Slevy-hosting-domeny.cz je nezávislý prehľad zľavových kódov na hostingové služby VEDOS (vedos.cz), ktoré prevádzkuje česká spoločnosť WEDOS. Nájdete tu kupóny na Hosting AI², Mailhosting AI², domény, virtuálne servery VPS ON a VPS SSD, zálohovacie úložisko Disk aj kód na predĺženie služieb.',
-      'Web prevádzkuje Václav Gabriel, webový vývojár z Brna (FixWeb.cz). Každý kód pred zverejnením overujeme priamo v objednávkovom formulári VEDOS: skontrolujeme, na ktoré tarify sa zľava vzťahuje, o koľko zníži cenu a do kedy platí. Keď služba skončí alebo kód prestane platiť, kupón z webu stiahneme a stránku aktualizujeme.',
+      'Každý kód pred zverejnením overujeme priamo v objednávkovom formulári VEDOS: skontrolujeme, na ktoré tarify sa zľava vzťahuje, o koľko zníži cenu a do kedy platí. Keď služba skončí alebo kód prestane platiť, kupón z webu stiahneme a stránku aktualizujeme.',
       'Projekt sa financuje cez partnerský (affiliate) program WEDOS. Keď si cez náš odkaz objednáte službu, dostaneme províziu; vy pritom platíte rovnako, s kupónom dokonca menej. Na výber kódov ani na obsah článkov nemá WEDOS vplyv a nie sme oficiálnym webom VEDOS ani WEDOS.',
     ],
   },
@@ -48,7 +48,7 @@ export const aboutPage: Record<Language, TrustPage> = {
     heading: 'About slevy-hosting-domeny.cz',
     paragraphs: [
       'Slevy-hosting-domeny.cz is an independent overview of discount codes for VEDOS (vedos.cz) hosting services, run by the Czech company WEDOS. You will find coupons for Hosting AI², Mailhosting AI², domains, VPS ON and VPS SSD virtual servers, Disk backup storage and a renewal code.',
-      'The site is run by Václav Gabriel, a web developer from Brno, Czech Republic (FixWeb.cz). Before publishing, every code is checked directly in the VEDOS order form: which plans it covers, how much it takes off the price and how long it is valid. When a service is discontinued or a code expires, we remove the coupon and update the page.',
+      'Before publishing, every code is checked directly in the VEDOS order form: which plans it covers, how much it takes off the price and how long it is valid. When a service is discontinued or a code expires, we remove the coupon and update the page.',
       'The project is funded through the WEDOS affiliate programme. If you order a service through our link, we receive a commission; you pay the same price, or less with a coupon. WEDOS has no say over which codes we list or what our articles say, and this is not an official VEDOS or WEDOS website.',
     ],
   },
@@ -58,7 +58,7 @@ export const aboutPage: Record<Language, TrustPage> = {
     heading: 'O projekcie slevy-hosting-domeny.cz',
     paragraphs: [
       'Slevy-hosting-domeny.cz to niezależny przegląd kodów rabatowych na usługi hostingowe VEDOS (vedos.cz), prowadzone przez czeską firmę WEDOS. Znajdziesz tu kupony na Hosting AI², Mailhosting AI², domeny, serwery wirtualne VPS ON i VPS SSD, magazyn kopii zapasowych Disk oraz kod na przedłużenie usług.',
-      'Stronę prowadzi Václav Gabriel, programista stron internetowych z Brna (FixWeb.cz). Każdy kod przed publikacją sprawdzamy bezpośrednio w formularzu zamówienia VEDOS: których planów dotyczy, o ile obniża cenę i do kiedy jest ważny. Gdy usługa zostanie wycofana lub kod wygaśnie, usuwamy kupon i aktualizujemy stronę.',
+      'Każdy kod przed publikacją sprawdzamy bezpośrednio w formularzu zamówienia VEDOS: których planów dotyczy, o ile obniża cenę i do kiedy jest ważny. Gdy usługa zostanie wycofana lub kod wygaśnie, usuwamy kupon i aktualizujemy stronę.',
       'Projekt jest finansowany z programu partnerskiego (affiliate) WEDOS. Jeśli zamówisz usługę przez nasz link, otrzymamy prowizję, a Ty zapłacisz tyle samo, z kuponem nawet mniej. WEDOS nie ma wpływu na wybór kodów ani treść artykułów i nie jest to oficjalna strona VEDOS ani WEDOS.',
     ],
   },
@@ -68,7 +68,7 @@ export const aboutPage: Record<Language, TrustPage> = {
     heading: 'Über slevy-hosting-domeny.cz',
     paragraphs: [
       'Slevy-hosting-domeny.cz ist eine unabhängige Übersicht über Gutscheincodes für die Hosting-Dienste von VEDOS (vedos.cz), betrieben vom tschechischen Unternehmen WEDOS. Sie finden hier Gutscheine für Hosting AI², Mailhosting AI², Domains, die virtuellen Server VPS ON und VPS SSD, den Backup-Speicher Disk sowie einen Verlängerungscode.',
-      'Betrieben wird die Seite von Václav Gabriel, Webentwickler aus Brno, Tschechien (FixWeb.cz). Jeden Code prüfen wir vor der Veröffentlichung direkt im Bestellformular von VEDOS: für welche Tarife er gilt, wie viel er vom Preis abzieht und wie lange er gültig ist. Wird ein Dienst eingestellt oder läuft ein Code ab, entfernen wir den Gutschein und aktualisieren die Seite.',
+      'Jeden Code prüfen wir vor der Veröffentlichung direkt im Bestellformular von VEDOS: für welche Tarife er gilt, wie viel er vom Preis abzieht und wie lange er gültig ist. Wird ein Dienst eingestellt oder läuft ein Code ab, entfernen wir den Gutschein und aktualisieren die Seite.',
       'Finanziert wird das Projekt über das Partnerprogramm (Affiliate) von WEDOS. Bestellen Sie über unseren Link, erhalten wir eine Provision; Sie zahlen denselben Preis, mit Gutschein sogar weniger. WEDOS hat keinen Einfluss auf die Auswahl der Codes oder den Inhalt der Artikel, und dies ist keine offizielle Website von VEDOS oder WEDOS.',
     ],
   },
@@ -78,7 +78,7 @@ export const aboutPage: Record<Language, TrustPage> = {
     heading: 'Chi siamo: slevy-hosting-domeny.cz',
     paragraphs: [
       "Slevy-hosting-domeny.cz è una panoramica indipendente dei codici sconto per i servizi di hosting VEDOS (vedos.cz), gestiti dall'azienda ceca WEDOS. Qui trovi coupon per Hosting AI², Mailhosting AI², domini, server virtuali VPS ON e VPS SSD, lo spazio di backup Disk e un codice per i rinnovi.",
-      "Il sito è gestito da Václav Gabriel, sviluppatore web di Brno, Repubblica Ceca (FixWeb.cz). Prima della pubblicazione verifichiamo ogni codice direttamente nel modulo d'ordine VEDOS: a quali piani si applica, quanto riduce il prezzo e fino a quando è valido. Quando un servizio viene ritirato o un codice scade, rimuoviamo il coupon e aggiorniamo la pagina.",
+      "Prima della pubblicazione verifichiamo ogni codice direttamente nel modulo d'ordine VEDOS: a quali piani si applica, quanto riduce il prezzo e fino a quando è valido. Quando un servizio viene ritirato o un codice scade, rimuoviamo il coupon e aggiorniamo la pagina.",
       "Il progetto si finanzia con il programma di affiliazione WEDOS. Se ordini un servizio tramite il nostro link riceviamo una commissione, mentre tu paghi lo stesso prezzo, o meno con il coupon. WEDOS non influisce sulla scelta dei codici né sul contenuto degli articoli e questo non è un sito ufficiale VEDOS o WEDOS.",
     ],
   },
