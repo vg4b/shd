@@ -274,38 +274,6 @@ const VoucherPage: React.FC<VoucherPageProps> = ({ category }) => {
       <script type="application/ld+json">
         {JSON.stringify({
           "@context": "https://schema.org",
-          "@type": "Product",
-          "name": t(`${serviceKey}.title` as any),
-          "description": t(`${serviceKey}.content` as any),
-          "brand": {
-            "@type": "Brand",
-            "name": "Vedos.cz"
-          },
-          "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "CZK",
-            "availability": "https://schema.org/InStock",
-            "validThrough": couponData.validUntil,
-            "priceSpecification": {
-              "@type": "PriceSpecification",
-              "priceCurrency": "CZK",
-              "eligibleQuantity": {
-                "@type": "QuantitativeValue",
-                "unitText": "Discount Code: " + couponData.code
-              }
-            },
-            "seller": {
-              "@type": "Organization",
-              "name": "Vedos.cz"
-            },
-            "url": `https://slevy-hosting-domeny.cz${language === 'cs' ? '' : `/${language}`}/${category.replace(/([A-Z])/g, '-$1').toLowerCase().replace(/^-/, '')}/`
-          }
-        })}
-      </script>
-      <script type="application/ld+json">
-        {JSON.stringify({
-          "@context": "https://schema.org",
           "@type": "WebPage",
           "name": t(`${serviceKey}.title` as any),
           "description": t(`${serviceKey}.content` as any),
