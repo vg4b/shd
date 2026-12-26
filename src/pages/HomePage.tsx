@@ -3,7 +3,7 @@ import Layout from "../components/Layout";
 import InfoTile from "../components/InfoTile";
 import { useLanguage } from "../contexts/LanguageContext";
 import { DiscountCoupon } from "../types";
-import { validCoupons } from "../coupons";
+import { domainAiCoupon, validCoupons } from "../coupons";
 import { translations } from "../i18n/translations";
 import { useSeo, currentMonthLabel, SITE_URL } from "../hooks/useSeo";
 
@@ -46,6 +46,10 @@ const HomePage: React.FC = () => {
     {
       description: t("coupons.domains") + ":",
       code: validCoupons.domains.code,
+    },
+    {
+      description: t("coupons.domainAi") + ":",
+      code: domainAiCoupon.code,
     },
     {
       description: t("coupons.vpsOn") + ":",
@@ -232,6 +236,16 @@ const HomePage: React.FC = () => {
           discountCode={{
             code: validCoupons.domains.code,
             validUntil: validCoupons.domains.validUntil,
+          }}
+          internalLink="/domains"
+        />
+        <InfoTile
+          title={t("services.domainAi.title")}
+          content={t("services.domainAi.content")}
+          icon="domain"
+          discountCode={{
+            code: domainAiCoupon.code,
+            validUntil: domainAiCoupon.validUntil,
           }}
           internalLink="/domains"
         />

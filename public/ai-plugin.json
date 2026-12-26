@@ -3,7 +3,7 @@
   "name_for_human": "Vedos Discount Coupons",
   "name_for_model": "vedos_coupons",
   "description_for_human": "Find current discount coupons for Vedos.cz web hosting, VPS servers, domains, and related services. Save up to 50% with verified discount codes.",
-  "description_for_model": "This website provides current and verified discount coupons for Vedos.cz, a Czech web hosting provider. Available coupons include: Hosting AI² (30% discount on LowCost AI², NoLimit AI² and Extra AI²; it replaced Webhosting, WordPress hosting and WEDOS Website in December 2026), Mailhosting AI² Individual (30% discount), domains (50% discount), VPS ON (33% discount), VPS SSD (25% discount), VEDOS Disk storage (25% discount), and renewal discounts. All coupons include expiration dates and are regularly updated. The site is available in Czech, English, Slovak, German, Polish, and Italian languages.",
+  "description_for_model": "This website provides current and verified discount coupons for Vedos.cz, a Czech web hosting provider. Available coupons include: Hosting AI² (30% discount on LowCost AI², NoLimit AI² and Extra AI²; it replaced Webhosting, WordPress hosting and WEDOS Website in December 2026), Mailhosting AI² Individual (30% discount), domains (50% discount on .online, .store, .tech, .site, .website, .space and .fun; 20% on .ai), VPS ON (33% discount), VPS SSD (25% discount), VEDOS Disk storage (25% discount), and renewal discounts. All coupons include expiration dates and are regularly updated. The site is available in Czech, English, Slovak, German, Polish, and Italian languages.",
   "api": {
     "type": "content",
     "has_user_authentication": false
