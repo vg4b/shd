@@ -83,6 +83,8 @@ for (const lang of config.languages) {
         fail(`${url}: invalid JSON-LD`);
       }
     }
+    // The site lists coupons and sells nothing, so Product markup would trigger Google's merchant listing checks
+    if (jsonLd.some((block) => /"@type":\s*"Product"/.test(block.replace(/&quot;/g, '"')))) fail(`${url}: unexpected Product JSON-LD`);
     const needsJsonLd = route === '' || route.startsWith('blog/') || (!['blog', 'privacy', 'about', 'contact'].includes(route));
     if (needsJsonLd && jsonLd.length === 0) fail(`${url}: no JSON-LD`);
 
