@@ -4,7 +4,7 @@ import { useLanguage } from '../contexts/LanguageContext';
 import { useLanguageAwareNavigation } from '../hooks/useLanguageAwareNavigation';
 import Layout from '../components/Layout';
 import InfoTile from '../components/InfoTile';
-import { validCoupons } from '../coupons';
+import { domainAiCoupon, validCoupons } from '../coupons';
 import { translations } from '../i18n/translations';
 import { useSeo, currentMonthLabel } from '../hooks/useSeo';
 
@@ -139,6 +139,17 @@ const VoucherPage: React.FC<VoucherPageProps> = ({ category }) => {
               <h2>{t('services.hostingAi.title')}: LowCost AI² · NoLimit AI² · Extra AI²</h2>
               <p>
                 {t('discountCode')}: <strong>{couponData.code}</strong> · {t('validUntil')} {couponData.validUntil}
+              </p>
+            </div>
+          </div>
+        )}
+        {category === 'domains' && (
+          <div className="col-12 mb-4">
+            <div className="wp-recommended-banner">
+              <h2>{t('coupons.domainAi')}</h2>
+              <p>{t('services.domainAi.content')}</p>
+              <p>
+                {t('discountCode')}: <strong>{domainAiCoupon.code}</strong> · {t('validUntil')} {domainAiCoupon.validUntil}
               </p>
             </div>
           </div>

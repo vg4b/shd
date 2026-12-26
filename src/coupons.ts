@@ -28,18 +28,18 @@ export const validCoupons: Record<
     discount: 30,
   },
   vpsOn: {
-    code: "VN261OVUUB",
-    validUntil: "31.12.2026",
+    code: "VO27XZVVEZ",
+    validUntil: "31.12.2027",
     discount: 33,
   },
   vpsSsd: {
-    code: "VD261L7JYS",
-    validUntil: "31.12.2026",
+    code: "VS27K9GAQU",
+    validUntil: "31.12.2027",
     discount: 25,
   },
   disk: {
-    code: "WD261YSHIV",
-    validUntil: "31.12.2026",
+    code: "WD272WRRHA",
+    validUntil: "31.12.2027",
     discount: 25,
   },
   // Mailhosting AI² Individual only (not valid for Business)
@@ -53,10 +53,17 @@ export const validCoupons: Record<
     validUntil: "20.9.2026",
   },
   domains: {
-    code: "DM261BOE47",
-    validUntil: "31.12.2026",
+    code: "DM27EAQTPT",
+    validUntil: "31.12.2027",
     discount: 50,
   },
+};
+
+// Second domain coupon, shown on the domains page (it has no page of its own)
+export const domainAiCoupon: Coupon = {
+  code: "DMAI27YDKN",
+  validUntil: "28.2.2027",
+  discount: 20,
 };
 
 // Commented out services for reference:
